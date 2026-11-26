@@ -199,6 +199,12 @@ export default async function BlogArticlePage({ params }: Props) {
                       {paragraph}
                     </p>
                   ))}
+                  {section.image && (
+                    <figure className="mt-5">
+                      <Image {...{ src: section.image.src, alt: section.image.alt, width: section.image.width, height: section.image.height }} className="h-auto w-full border border-line" sizes="(min-width: 1024px) 740px, 90vw" />
+                      <figcaption className="mt-2 text-sm text-graphite">{section.image.caption}</figcaption>
+                    </figure>
+                  )}
                   {section.links?.map((link) => (
                     <p key={link.href} className="mt-4 text-sm font-semibold text-evergreen">
                       <Link href={link.href} className="underline underline-offset-4">{link.label}</Link>

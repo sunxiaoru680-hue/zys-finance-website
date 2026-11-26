@@ -8,6 +8,7 @@ export type EditorialFaq = {
 export type EditorialSection = {
   heading: string;
   paragraphs: string[];
+  image?: { src: string; alt: string; width: number; height: number; caption: string };
   links?: { href: string; label: string }[];
   subsections?: {
     heading: string;

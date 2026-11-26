@@ -5,6 +5,78 @@ const published = "2026-11-19";
 
 export const professionalArticles: EditorialArticle[] = [
   {
+    slug: "hong-kong-company-registration-three-day-case",
+    title: "Hong Kong Company Registration: A Three-Day Case and Document Checklist",
+    metaTitle: "Hong Kong Company Registration: Three-Day Case & Checklist",
+    description: "See what a recent three-day Hong Kong company registration involved, what founders should prepare, and what to do after the certificates arrive.",
+    summary: "In a recent ZYS Advisory engagement, a new Hong Kong company received its certificates about three days after the required materials were ready. This case explains the timeline and gives founders a practical pre-filing and handover checklist.",
+    published: "2026-11-26",
+    updated: "2026-11-26",
+    category: "Hong Kong Company Formation",
+    readingTime: "5 min read",
+    keyword: "Hong Kong company registration",
+    imageAlt: "ZYS Advisory Hong Kong company registration case study cover",
+    relatedServiceHrefs: ["/services/hong-kong-company-registration"],
+    relatedArticleSlugs: ["hong-kong-company-registration-for-foreigners-2026", "hong-kong-company-annual-compliance-guide-2026"],
+    facebookPost: `A recent Hong Kong incorporation took about three days once the materials were ready. See what to prepare and what still needs to happen after issuance. This is a case timeline, not a guarantee.
+
+${siteUrl}/blog/hong-kong-company-registration-three-day-case
+
+#HongKongCompany #CompanyRegistration #CrossBorderBusiness #ZYSAdvisory`,
+    sections: [
+      {
+        heading: "The case: what the three days covered",
+        paragraphs: [
+          "ZYS Advisory recently completed the registration of a new Hong Kong company. In this engagement, approximately three days elapsed from having the required materials ready to receiving the certificates. The clock did not start at the first inquiry. The timing is specific to this engagement and is based on the project account, not on a timestamp or filing receipt visible on the certificate.",
+          "The excerpt below comes from the actual Business Registration Certificate (BRC). The rest of the document is withheld to protect the client. The BRC is distinct from the Certificate of Incorporation (CI), which records the formation of the company. Under the one-stop registration arrangement, an approved local incorporation application produces both certificates. Neither certificate grants a sector-specific licence or guarantees a bank account."
+        ],
+        image: {
+          src: "/images/hk-registration-certificate-excerpt.png",
+          alt: "Original Hong Kong registration certificate header showing Form 2 and the Business Registration Ordinance",
+          width: 840,
+          height: 98,
+          caption: "Excerpt from the actual Business Registration Certificate. Only the non-identifying header is shown."
+        }
+      },
+      {
+        heading: "What to prepare before filing",
+        paragraphs: [
+          "Start with a one-page company brief: the proposed name and a backup, the founders and share allocation, the first directors and secretary, the Hong Kong registered office, and the intended business activity. Decide who will monitor official correspondence. Check the proposed name with the Companies Registry, and separately assess trademark risk if the name will also be your public brand.",
+          "Confirm that the private company will have at least one natural-person director and a company secretary, and that the sole director, if there is one, will not also act as secretary. If a shareholder is an overseas company, check its legal name, signatory authority and internal approval before sending the forms for signatures. Keep service-provider identity and address checks separate from the documents that are actually filed."
+        ]
+      },
+      {
+        heading: "From application package to certificate issuance",
+        paragraphs: [
+          "For a local company limited by shares, prepare Form NNC1, a copy of the Articles of Association and the notice to the Business Registration Office, Form IRBR1. Check that spelling, addresses, appointments and share details match before filing. Check current official fees and verify that each signature comes from the right person.",
+          "The Companies Registry says electronic certificates for private companies limited by shares are normally issued within one hour after electronic submission, while hard-copy applications for companies limited by shares normally take four working days. Those benchmarks start at submission, not at the first consultation or the start of document collection. Missing signatures, an unresolved name or a query about the application can change the practical schedule."
+        ],
+        links: [{ href: "https://www.cr.gov.hk/en/services/register-company.htm", label: "Hong Kong Companies Registry: incorporation and certificate issuance" }]
+      },
+      {
+        heading: "What to do after the certificates arrive",
+        paragraphs: [
+          "Review both certificates against the approved filing. Archive the incorporation forms and articles, confirm who maintains statutory records and receives official notices, and put the annual return and business registration renewal on the calendar as separate tasks. Set up bookkeeping before the first transaction and confirm what audit, tax and licensing obligations apply to the business.",
+          "For a trading company, map a real transaction before accepting the first order. Identify the entity that contracts with the supplier, takes title to the goods, invoices the buyer and receives payment. If a mainland affiliate handles sourcing or quality control, document its role and how costs are allocated. Registration in Hong Kong does not by itself determine the tax treatment of the profits. Bank onboarding is separate: prepare a clear explanation of the ownership, markets, payment flows and commercial records."
+        ]
+      },
+      {
+        heading: "Prepare for a document-readiness review",
+        paragraphs: [
+          "If your launch has a fixed date, work backwards from the first contract, payment or shipment, not only the incorporation date. Identify which steps depend on the new company and which can run beforehand. Ask your adviser to distinguish official filing fees, service fees and recurring maintenance in the quote.",
+          "For an initial consultation, share the proposed activity, shareholder structure, target start date and whether you need company-secretarial, registered-office or accounting support. Avoid sending passports or identity documents in an unsecured first message."
+        ],
+        links: [{ href: "/contact", label: "Request a Hong Kong company registration consultation" }]
+      }
+    ],
+    faqs: [
+      { question: "Is three-day Hong Kong company registration guaranteed?", answer: "No. About three days was the timeline for this engagement once its required materials were ready. Preparation, filing and review times vary." },
+      { question: "Is the Business Registration Certificate the same as the Certificate of Incorporation?", answer: "No. The two documents serve different purposes. The image in this case is an excerpt of the Business Registration Certificate." },
+      { question: "Can an overseas company be a shareholder?", answer: "Yes. Confirm the shareholder's legal name, its signatory authority and the corporate records needed for onboarding and the filing." },
+      { question: "Does incorporation include bank account approval?", answer: "No. Each bank or payment provider reviews ownership, activity and supporting records independently." }
+    ]
+  },
+  {
     slug: "china-commercial-contract-review-checklist-foreign-companies-2026",
     title: "China Commercial Contract Review Checklist for Foreign Companies in 2026",
     metaTitle: "China Contract Review Checklist 2026 | Foreign Companies",
