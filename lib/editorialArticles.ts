@@ -5613,5 +5613,157 @@ ${siteUrl}/blog/china-wfoe-bank-foreign-exchange-account-closure-2026
       { question: "Can a company close its bank account after its business licence has been deregistered?", answer: "The national deregistration guide recognises post-deregistration bank-account closure, including a route where the company chop is lost. Coordinate early with the bank because signatory and evidence requirements still apply." },
       { question: "How long does China WFOE bank account closure take?", answer: "There is no reliable universal project timeline. Open balances, guarantees, loans, refunds, foreign-exchange registration, shareholder remittance, bank compliance review and missing documents can all affect completion." }
     ]
+  },
+  {
+    slug: "china-wfoe-tax-deregistration-clearance-guide-2026",
+    title: "China WFOE Tax Deregistration in 2026: Tax Clearance, Filings and Exit Risks",
+    metaTitle: "China WFOE Tax Deregistration | 2026 Guide",
+    description: "Prepare China WFOE tax deregistration with a controlled review of outstanding filings, invoices, assets, withholding, export refunds and income-tax liquidation.",
+    summary: "China WFOE tax deregistration is not a single form submitted after operations stop. The company should run a tax-clearance pre-check, reconcile filings and accounting, resolve invoices and tax-control matters, complete enterprise-income-tax liquidation and other outstanding items, then obtain or confirm the tax-clearance result needed for corporate deregistration.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    category: "China Corporate Exit",
+    readingTime: "12 min read",
+    keyword: "China WFOE tax deregistration",
+    longTailKeywords: [
+      "China company tax clearance",
+      "WFOE tax cancellation procedure China",
+      "China tax deregistration pre-check",
+      "China company liquidation tax filing",
+      "China tax clearance certificate company closure",
+      "cancel VAT and fapiao registration China",
+      "China export tax refund deregistration",
+      "foreign-invested company tax closure checklist"
+    ],
+    imageAlt: "China WFOE tax deregistration workflow covering tax clearance filings invoices assets and liquidation income tax",
+    relatedServiceHrefs: ["/services/tax-consulting", "/services/company-deregistration", "/services/accounting-services", "/services/corporate-legal-advisory"],
+    relatedArticleSlugs: ["china-company-deregistration-liquidation-guide-2026", "china-tax-health-check-foreign-companies-2026", "china-vat-fapiao-compliance-guide-2026", "china-wfoe-bank-foreign-exchange-account-closure-2026"],
+    facebookPost: `New 2026 Guide from ZYS Advisory
+
+China WFOE Tax Deregistration
+
+Tax clearance is a separate exit workstream, not a formality after the business stops. Our guide covers the pre-check, outstanding returns, invoices, assets, withholding, export refunds, liquidation income tax and clearance result.
+
+Read the guide:
+${siteUrl}/blog/china-wfoe-tax-deregistration-clearance-guide-2026
+
+#ChinaBusiness #TaxCompliance #WFOE #CompanyDeregistration #ZYSAdvisory`,
+    sections: [
+      {
+        heading: "Understand what tax deregistration does—and does not do",
+        paragraphs: [
+          "China WFOE tax deregistration closes the company's tax registration after its tax obligations and relevant administrative items are resolved. It is a required workstream within an ordinary company exit, but it does not itself dissolve the company, terminate employees, cancel Customs records, close bank accounts or settle creditors.",
+          "The 2025 revised national Enterprise Deregistration Guide separates tax cancellation from market-registration cancellation and describes information sharing between tax and registration authorities. Where an electronic tax-clearance result is shared, the company may not need a paper certificate, but the underlying tax review is not waived.",
+          "Begin before the final operating cut-off. A company that loses finance staff, accounting access, invoice records or bank payment capability before the tax work is complete can turn a manageable clearance into a reconstruction project."
+        ],
+        links: [{ href: "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/djzcj/art/2025/art_1b0f53c66d4c4daf893f7220a394ac7b.html", label: "Official Enterprise Deregistration Guide (2025 Revision)" }, { href: "/services/tax-consulting", label: "Request a China tax-exit review" }]
+      },
+      {
+        heading: "Run a tax-clearance pre-check before filing",
+        paragraphs: [
+          "Use the competent tax authority's current electronic or service-hall route to identify outstanding matters before submitting the final clearance application. Review tax status, unfiled periods, unpaid tax and surcharges, penalties, invoice and tax-control items, withholding registrations, export-refund status and any active inspection or risk task.",
+          "A pre-check is a starting point, not a guarantee. It may identify system-recorded items while accounting reconciliation reveals other matters, such as unrecorded asset disposals, related-party balances, unpaid withholding or invoices inconsistent with the underlying transaction.",
+          "Assign an owner and evidence for every open item. Record whether the item must be filed, paid, corrected, cancelled, explained or confirmed as not applicable, and keep status screenshots or notices in the closure file."
+        ],
+        links: [{ href: "https://jiangsu.chinatax.gov.cn/art/2026/10/22/art_16876_6641.html", label: "2026 official tax authority guidance on clearance preparation" }]
+      },
+      {
+        heading: "Reconcile accounting records to tax filings",
+        paragraphs: [
+          "Reconcile the general ledger, trial balance, tax returns, invoice data, bank statements, Customs data, payroll, fixed assets, inventory, receivables, payables and related-party accounts through the proposed closure date. Explain differences rather than clearing balances with unsupported journal entries.",
+          "Check VAT, corporate income tax, individual income tax withholding, surtaxes, stamp tax, property and land-related taxes and any sector-specific taxes applicable to the company. Confirm whether branches or cross-regional activities create allocated or local filing issues.",
+          "Preserve source documents and system exports before users leave or subscriptions are cancelled. Tax deregistration does not eliminate record-retention duties or prevent later examination of periods when the company operated."
+        ],
+        links: [{ href: "/services/accounting-services", label: "Reconcile China closure accounts" }, { href: "/blog/china-accounting-bookkeeping-requirements-2026", label: "China accounting and bookkeeping requirements" }]
+      },
+      {
+        heading: "Complete outstanding returns, payments and corrections",
+        paragraphs: [
+          "File all required returns through the final taxable period, pay confirmed tax, surcharges and penalties, and correct inaccurate prior filings where necessary. A zero business volume does not automatically mean that no return is required.",
+          "If the company is in abnormal tax status, resolve the status and complete missing filings before expecting clearance. The national guide describes simplified batch handling for certain zero-return periods, but eligibility depends on the facts and authority review.",
+          "Do not hide income, dispose of records or transfer assets to obtain a clean-looking balance sheet. False or incomplete deregistration information can result in recovery of tax, penalties and other liability after the attempted exit."
+        ]
+      },
+      {
+        heading: "Close invoice, fapiao and tax-control matters",
+        paragraphs: [
+          "Review unused paper or electronic invoices, red-letter corrections, customer invoice requests, supplier invoices, tax-control equipment and invoicing qualifications. Complete valid business invoicing before access is removed, while avoiding invoices unsupported by a genuine transaction.",
+          "The 2025 national guide identifies invoice and tax-control matters among the items that may need to be concluded during tax cancellation. The exact steps depend on the company's invoice type, local systems and current status.",
+          "Align the invoice cut-off with customer collections, contract termination and VAT reporting. Keep an audit trail showing how unused items, corrections and final sales or disposals were handled."
+        ],
+        links: [{ href: "/blog/china-vat-fapiao-compliance-guide-2026", label: "China VAT and fapiao compliance guide" }]
+      },
+      {
+        heading: "Review assets and liquidation tax consequences",
+        paragraphs: [
+          "Identify cash, receivables, inventory, fixed assets, intellectual property, investments, loans, deposits, real estate and other property. Decide how each item will be collected, sold, transferred, distributed, written off or otherwise resolved with legal, accounting and tax support.",
+          "A transfer to a shareholder or affiliate is not automatically tax-free. Review pricing, VAT, corporate income tax, withholding, stamp tax and other relevant consequences, as well as whether supporting invoices, valuations or approvals are needed.",
+          "The national guide states that unresolved equity, debt investments, land-use rights or real estate and uncompleted liquidation tax can prevent tax cancellation. Do not apply for clearance while material assets remain unexplained."
+        ]
+      },
+      {
+        heading: "Prepare corporate-income-tax liquidation filings",
+        paragraphs: [
+          "A company entering liquidation should distinguish its ordinary operating tax period from the liquidation period and complete the required enterprise-income-tax liquidation reporting. Calculate asset realisation, debt settlement, liquidation costs, taxes, prior losses where legally usable and the remaining property available for distribution.",
+          "The Enterprise Income Tax Law requires an enterprise to file and pay tax on liquidation income before deregistration. The liquidation calculation should reconcile to the shareholder-approved liquidation report and the accounting records used for creditor settlement.",
+          "Do not treat residual cash as a dividend merely because accumulated profits once existed. Distribution character and tax treatment depend on the final liquidation facts, investor entitlement and applicable rules."
+        ],
+        links: [{ href: "/blog/china-profit-repatriation-guide-2026", label: "Distinguish dividends from liquidation distributions" }]
+      },
+      {
+        heading: "Resolve withholding, payroll and related-party balances",
+        paragraphs: [
+          "Confirm final payroll, bonuses, severance, benefits and individual-income-tax withholding. Reconcile payments to employees and service providers and ensure the company retains the evidence needed for final filings.",
+          "Review unpaid royalties, interest, service fees, management charges, loans and other cross-border or related-party balances. Determine whether payment, waiver, set-off or write-off creates withholding, VAT, corporate-income-tax, transfer-pricing or foreign-exchange consequences.",
+          "Do not delete a related-party payable simply to simplify the balance sheet. Document the commercial history, agreement, service evidence, pricing and final settlement route."
+        ],
+        links: [{ href: "/blog/cross-border-tax-risk-for-service-fees-from-china", label: "China cross-border service-fee tax guide" }, { href: "/blog/china-related-party-service-agreements-transfer-pricing-2026", label: "Related-party service and transfer-pricing guide" }]
+      },
+      {
+        heading: "Clear export refunds, Customs and other connected items",
+        paragraphs: [
+          "An exporter should reconcile declarations, foreign-currency receipts, invoices and export tax-refund records and settle any refund or exemption matter before clearance. The national guide identifies unclosed export refund amounts as an example of an item that can prevent tax deregistration.",
+          "Coordinate with Customs where import duties, bonded goods, guarantees or open declarations remain. Tax and Customs cancellations are separate, but data mismatches and unresolved transactions can affect both workstreams.",
+          "Keep the relevant bank account operational until authorised tax payments, refunds and closure costs are complete. Sequence tax clearance with Customs, bank and market-registration steps rather than closing each workstream in isolation."
+        ],
+        links: [{ href: "/blog/china-customs-registration-cancellation-guide-2026", label: "China Customs registration cancellation guide" }, { href: "/blog/china-wfoe-bank-foreign-exchange-account-closure-2026", label: "China WFOE bank-account closure guide" }]
+      },
+      {
+        heading: "Understand immediate and commitment-based clearance routes",
+        paragraphs: [
+          "The national guide describes immediate clearance for certain taxpayers with no tax matters or risk items and a commitment-based route for specified eligible taxpayers. Conditions include the taxpayer's filing, invoice, debt, penalty, inspection and tax-credit status.",
+          "Eligibility is not a waiver of tax. A taxpayer using a commitment route must satisfy its commitment and remains responsible for the accuracy of its information and unresolved obligations.",
+          "If the company does not qualify or does not choose to make a commitment, it should complete the notified outstanding matters before applying again. Do not promise a fixed completion time before the pre-check and reconciliation are finished."
+        ]
+      },
+      {
+        heading: "Obtain and preserve the clearance result",
+        paragraphs: [
+          "After the tax authority completes the process, obtain the applicable tax-clearance document or confirm that the electronic result has been shared with the market-registration authority. Verify the company name, unified social credit code and status before relying on it.",
+          "Archive the application, pre-check, notices, returns, payment receipts, invoice and equipment handling, liquidation filings, explanations, correspondence and clearance result. Keep records accessible to the appointed custodian after the finance team leaves.",
+          "Tax clearance supports the company deregistration application but does not protect a false filing or erase liabilities created by concealment. Maintain a complete, reviewable exit file."
+        ]
+      },
+      {
+        heading: "Use a WFOE tax-deregistration checklist and request support",
+        paragraphs: [
+          "Prepare the business licence, dissolution decision, tax profile, pre-check result, ledgers, returns, invoices, bank and Customs data, payroll, asset register, investments, related-party balances, export-refund status and proposed liquidation report.",
+          "ZYS Advisory can coordinate accounting reconciliation, tax-clearance preparation, liquidation tax calculations and the sequence with corporate, Customs and bank workstreams, working with qualified legal or specialist advisers where required.",
+          "Request a scoped consultation through the contact form, WhatsApp or info@zysadvisory.com. Do not send tax-portal passwords, banking credentials, complete payroll files or unredacted identity documents in an unsecured first message.",
+          "Reviewed December 3, 2026 against the SAMR-led Enterprise Deregistration Guide (2025 Revision), current official tax-clearance guidance and 2026 tax-authority instructions linked above. Confirm the company's location, tax status and transaction history before acting."
+        ],
+        links: [{ href: "/contact", label: "Request a China WFOE tax deregistration consultation" }, { href: "/blog/china-company-deregistration-liquidation-guide-2026", label: "Full China company deregistration guide" }]
+      }
+    ],
+    faqs: [
+      { question: "Does a China WFOE need tax clearance before company deregistration?", answer: "For an ordinary exit, the company must resolve tax matters and obtain or electronically confirm the tax-clearance result used by the market-registration authority." },
+      { question: "What does the tax authority check during WFOE tax deregistration?", answer: "The review can cover outstanding returns and payments, penalties, invoices and tax-control matters, enterprise-income-tax liquidation, assets, withholding, export refunds, inspections and other unresolved items." },
+      { question: "Can a company with no recent business obtain immediate tax clearance?", answer: "Some taxpayers with no tax matters or qualifying low-risk facts may use an immediate or commitment-based route. Eligibility depends on the official conditions and the company's actual status." },
+      { question: "Must a WFOE complete an enterprise-income-tax liquidation filing?", answer: "A company in liquidation should assess and complete the applicable liquidation reporting and pay tax on liquidation income before deregistration." },
+      { question: "What happens to unused fapiao during tax cancellation?", answer: "The company should complete the applicable invoice and tax-control procedures, including handling unused invoices and corrections, through the current local process." },
+      { question: "Can tax deregistration be completed with assets still on the balance sheet?", answer: "Material assets and investments generally need a documented lawful treatment and related tax analysis. Unresolved assets or liquidation tax can prevent clearance." },
+      { question: "Is a paper tax-clearance certificate always required?", answer: "Not always. Where tax and registration authorities share electronic clearance information, the company may not need to submit a paper document, but it should preserve evidence of the result." },
+      { question: "How long does China WFOE tax deregistration take?", answer: "There is no reliable universal timeline. Filing history, invoices, assets, export refunds, inspections, abnormal status and the quality of the reconciliation all affect completion." }
+    ]
   }
 ];
