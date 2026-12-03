@@ -5765,5 +5765,157 @@ ${siteUrl}/blog/china-wfoe-tax-deregistration-clearance-guide-2026
       { question: "Is a paper tax-clearance certificate always required?", answer: "Not always. Where tax and registration authorities share electronic clearance information, the company may not need to submit a paper document, but it should preserve evidence of the result." },
       { question: "How long does China WFOE tax deregistration take?", answer: "There is no reliable universal timeline. Filing history, invoices, assets, export refunds, inspections, abnormal status and the quality of the reconciliation all affect completion." }
     ]
+  },
+  {
+    slug: "hong-kong-company-deregistration-guide-2026",
+    title: "Hong Kong Company Deregistration in 2026: NNO, NDR1, Tax and Asset Checklist",
+    metaTitle: "Hong Kong Company Deregistration | 2026 Guide",
+    description: "Deregister a solvent Hong Kong private company with a controlled plan for eligibility, tax clearance, NNO, NDR1, assets, bank accounts and final compliance.",
+    summary: "Hong Kong company deregistration is designed for an eligible defunct solvent private company or company limited by guarantee. Before applying, the company should stop business, settle liabilities, remove property and bank balances, complete tax work, obtain the Inland Revenue Department's Notice of No Objection and file Form NDR1 while continuing its legal obligations until dissolution.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    category: "Hong Kong Company Exit",
+    readingTime: "11 min read",
+    keyword: "Hong Kong company deregistration",
+    longTailKeywords: [
+      "close a Hong Kong limited company",
+      "Hong Kong company deregistration procedure",
+      "Hong Kong Notice of No Objection NNO",
+      "Hong Kong Form NDR1 deregistration",
+      "Hong Kong company tax clearance before closure",
+      "deregister a dormant Hong Kong company",
+      "Hong Kong company bank account closure",
+      "Hong Kong company deregistration checklist"
+    ],
+    imageAlt: "Hong Kong company deregistration workflow covering eligibility NNO NDR1 taxes assets bank accounts and dissolution",
+    relatedServiceHrefs: ["/services/hong-kong-company-registration", "/services/corporate-legal-advisory", "/services/tax-consulting", "/services/accounting-services"],
+    relatedArticleSlugs: ["hong-kong-company-registration-for-foreigners-2026", "hong-kong-company-annual-compliance-guide-2026", "hong-kong-company-registration-three-day-case", "china-company-deregistration-liquidation-guide-2026"],
+    facebookPost: `New 2026 Guide from ZYS Advisory
+
+Hong Kong Company Deregistration
+
+Stopping business does not dissolve a Hong Kong company. Our new guide explains eligibility, debt and asset clearance, tax filings, the IRD Notice of No Objection, Form NDR1, ongoing compliance and the risks of leaving property behind.
+
+Read the guide:
+${siteUrl}/blog/hong-kong-company-deregistration-guide-2026
+
+#HongKongCompany #CompanyDeregistration #TaxCompliance #CrossBorderBusiness #ZYSAdvisory`,
+    sections: [
+      {
+        heading: "Confirm that deregistration is the correct exit route",
+        paragraphs: [
+          "Hong Kong company deregistration under section 750 of the Companies Ordinance is a streamlined route for an eligible defunct solvent local private company or local company limited by guarantee. It is not a substitute for liquidation where the company cannot pay its debts, has material disputes or requires a liquidator to realise and distribute assets.",
+          "A registered non-Hong Kong company, public company or an excluded type cannot simply use the same application. Confirm the entity type, solvency, assets, liabilities, legal proceedings and group structure before deciding between deregistration, members' voluntary winding up or another route.",
+          "Stopping trade, declaring the company dormant or allowing the Business Registration Certificate to expire does not dissolve the company. Until the Companies Registry completes the statutory process, the company and its officers remain responsible for applicable filings and compliance."
+        ],
+        links: [{ href: "https://www.cr.gov.hk/en/faq/local-company/dereg-striking-off-winding-up.htm", label: "Companies Registry: deregistration eligibility and requirements" }, { href: "/services/corporate-legal-advisory", label: "Review a Hong Kong company exit" }]
+      },
+      {
+        heading: "Test every statutory eligibility condition",
+        paragraphs: [
+          "The members must agree to deregistration. The company must not have commenced business or must have ceased business for the required period before applying, must have no outstanding liabilities and must not be a party to legal proceedings.",
+          "The company must not own immovable property in Hong Kong. If it is a holding company, none of its subsidiaries may own immovable property in Hong Kong. Review direct and indirect records rather than relying only on the latest management accounts.",
+          "Document the eligibility review with member approval, current accounts, bank and creditor confirmations, litigation checks and an asset register. A false or reckless material statement in a deregistration application can create criminal and other consequences."
+        ],
+        links: [{ href: "https://www.cr.gov.hk/en/companies_ordinance/docs/part15-e.pdf", label: "Companies Ordinance Part 15: deregistration and restoration" }]
+      },
+      {
+        heading: "Stop business and control the final operating cut-off",
+        paragraphs: [
+          "Set a clear cut-off for new contracts, sales, purchasing, payroll and recurring subscriptions. Continue only the actions needed to collect receivables, settle obligations, prepare tax filings, realise assets and complete the closure process.",
+          "Terminate leases, employment, insurance, merchant accounts, licences, software and service contracts under their terms. Keep access to accounting, banking, government portals and records until all work is complete and evidence is safely archived.",
+          "Do not create new liabilities during the no-business period or use the company for a final transaction that contradicts the application facts. If activity restarts, reassess eligibility and timing before filing."
+        ]
+      },
+      {
+        heading: "Settle every debt and contingent liability",
+        paragraphs: [
+          "Prepare a full creditor list covering suppliers, employees, landlords, banks, tax, government fees, professional advisers, shareholders, related parties, guarantees, litigation costs and contingent claims. 'No outstanding liabilities' is broader than having no overdue supplier invoices.",
+          "Resolve shareholder and director current accounts with documented legal and accounting treatment. Obtain releases or closure evidence where appropriate, and do not assume that an informal group waiver will be understood without records.",
+          "If the company cannot pay all debts, stop and obtain insolvency advice. Deregistration is for a solvent company and should not be used to avoid creditors or transfer value improperly."
+        ],
+        links: [{ href: "/services/accounting-services", label: "Reconcile Hong Kong closure accounts" }]
+      },
+      {
+        heading: "Remove all assets before dissolution",
+        paragraphs: [
+          "Identify cash, bank balances, receivables, deposits, inventory, equipment, shares, loans, intellectual property, domains, refunds, insurance claims and contractual rights. Collect, sell, transfer or distribute them through a lawful, documented process before dissolution.",
+          "The official NDR1 guidance warns that property and rights remaining with the company immediately before dissolution may vest in the Hong Kong SAR Government as bona vacantia. A forgotten bank balance or receivable is therefore not a harmless housekeeping issue.",
+          "Review tax, stamp-duty, contractual and valuation implications before transferring assets to members or affiliates. Preserve approvals, agreements and accounting entries supporting the final treatment."
+        ],
+        links: [{ href: "https://www.cr.gov.hk/en/companies_ordinance/docs/NDR1_Specimen-e.pdf", label: "Official Form NDR1 notes and warnings" }]
+      },
+      {
+        heading: "Complete accounting, profits-tax and employer obligations",
+        paragraphs: [
+          "Bring the books up to date through the cessation date and prepare the accounts and tax information required for the final periods. Reconcile revenue, expenses, bank activity, related-party balances, payroll and asset disposals.",
+          "File outstanding profits-tax returns and respond to Inland Revenue Department enquiries or estimated assessments. Complete employer returns and employee reporting, business-registration matters and any other tax obligations applicable to the company's facts.",
+          "Do not assume that a dormant label or zero bank balance eliminates filing duties. The Inland Revenue Department considers the company's tax position before issuing a Notice of No Objection."
+        ],
+        links: [{ href: "/services/tax-consulting", label: "Prepare Hong Kong tax clearance" }, { href: "/blog/hong-kong-company-annual-compliance-guide-2026", label: "Hong Kong annual compliance guide" }]
+      },
+      {
+        heading: "Apply for the IRD Notice of No Objection",
+        paragraphs: [
+          "An applicant entitled to pursue deregistration should request the Inland Revenue Department's written Notice of No Objection, commonly called the NNO. Use the current application method and fee information published by the IRD.",
+          "The IRD will not issue the notice merely because the company has stopped trading. Outstanding returns, tax, business-registration amounts, employer obligations, enquiries or incomplete information should be resolved first.",
+          "Once issued, preserve the original or accepted electronic notice for the Companies Registry filing. The IRD says the deregistration application should normally be delivered to the Registry within three months of the notice, although the legislation does not specify that as an expiry period."
+        ],
+        links: [{ href: "https://www.ird.gov.hk/eng/faq/inn.htm", label: "IRD FAQ: Notice of No Objection" }, { href: "https://www.ird.gov.hk/eng/pdf/pam36e.pdf", label: "IRD guide to requesting an NNO" }]
+      },
+      {
+        heading: "File Form NDR1 with the Companies Registry",
+        paragraphs: [
+          "Submit the current Form NDR1, the prescribed fee and the IRD Notice of No Objection through an accepted Companies Registry channel. The applicant must be an eligible person, and a corporate applicant must nominate a natural person to receive notices.",
+          "Check the company number, registered name, applicant authority, cessation facts, eligibility declarations and contact details carefully. Keep the submission acknowledgement and respond promptly to any Registry query.",
+          "Filing the form does not immediately dissolve the company. The statutory Gazette process and Registry action must run their course, and no adviser should promise a guaranteed completion date or outcome."
+        ],
+        links: [{ href: "https://www.cr.gov.hk/en/electronic/e-servicesportal/faq/specified/general.htm", label: "Companies Registry e-filing information for NDR1" }]
+      },
+      {
+        heading: "Maintain the company until it is dissolved",
+        paragraphs: [
+          "Continue to monitor the registered office, email, e-Services account and correspondence from the Companies Registry and IRD. Preserve responsible officers and authorised access until the process is complete.",
+          "Unless a valid exemption or status applies, keep annual returns, tax filings and other obligations under review while the company remains registered. A pending deregistration application is not itself a blanket suspension of compliance.",
+          "Do not close every communication channel or destroy the company chop and records immediately after filing. The company may need to answer a query, settle a newly identified issue or withdraw and correct the application."
+        ]
+      },
+      {
+        heading: "Close bank and payment accounts without leaving property",
+        paragraphs: [
+          "Collect receivables and pay final liabilities before closing the last operating account. Then cancel cards, merchant facilities, payment wallets, direct debits and online users, and obtain final statements and closure evidence.",
+          "Distribute any lawful residual cash before dissolution under appropriate member approval and tax advice. Confirm that no refund, deposit, chargeback or incoming payment will arrive after the account is closed.",
+          "Never redirect a company receipt to a personal or unrelated account without a documented legal basis. A balance left behind can become property vested in the Government on dissolution and may require restoration or a separate recovery process."
+        ]
+      },
+      {
+        heading: "Retain records and understand restoration risk",
+        paragraphs: [
+          "Archive the member approval, cessation evidence, creditor and asset reconciliation, accounts, tax filings, NNO, NDR1, Registry correspondence, Gazette notices, bank closure and dissolution evidence. Assign a secure custodian and retain records for the applicable periods.",
+          "Deregistration does not make historical misconduct or liabilities disappear. Eligible persons may seek restoration under the Companies Ordinance, and the court or administrative process can revive the company in specified circumstances.",
+          "Notify banks, customers, suppliers, employees and relevant group functions of the final dissolution, while retaining enough evidence to answer later tax, audit, ownership or restoration questions."
+        ]
+      },
+      {
+        heading: "Use a Hong Kong deregistration checklist and request support",
+        paragraphs: [
+          "Prepare the Certificate of Incorporation and Business Registration Certificate, articles, member approval, cessation date, accounts, tax correspondence, creditor list, asset register, bank accounts, contracts, employees, subsidiaries, property findings and responsible contact person.",
+          "ZYS Advisory can coordinate document readiness, accounting cleanup, tax and NNO preparation, Form NDR1 filing support and the final compliance checklist with qualified Hong Kong company-secretarial, tax and legal professionals.",
+          "Request a scoped consultation through the contact form, WhatsApp or info@zysadvisory.com. Do not send bank credentials, complete identity documents or unredacted client records in an unsecured first message.",
+          "Reviewed December 3, 2026 against the Hong Kong Companies Registry's current deregistration FAQs, Companies Ordinance Part 15, Form NDR1 guidance and current IRD NNO materials linked above. Confirm the company's current liabilities, assets, tax status and entity type before acting."
+        ],
+        links: [{ href: "/contact", label: "Request a Hong Kong company deregistration consultation" }, { href: "/blog/hong-kong-company-registration-for-foreigners-2026", label: "Related guide: Hong Kong company registration" }]
+      }
+    ],
+    faqs: [
+      { question: "Which Hong Kong companies can apply for deregistration?", answer: "An eligible defunct solvent local private company or local company limited by guarantee may apply if it satisfies all statutory conditions. Public, insolvent and excluded companies need another route." },
+      { question: "How long must a Hong Kong company stop business before applying?", answer: "The official eligibility conditions require that the company has not commenced business or has not operated during the three months immediately before the application." },
+      { question: "What is the Notice of No Objection for Hong Kong deregistration?", answer: "It is the Inland Revenue Department's written notice that it has no objection to the company being deregistered. It must accompany the Companies Registry application." },
+      { question: "What is Form NDR1?", answer: "NDR1 is the Companies Registry application form used for deregistration of an eligible private company or company limited by guarantee under section 750." },
+      { question: "Can a company deregister with debts or a bank balance?", answer: "No outstanding liabilities are allowed, and all property should be dealt with before dissolution. Property left in the company may vest in the Hong Kong SAR Government." },
+      { question: "Must annual returns and tax filings continue after NDR1 is filed?", answer: "The company remains registered until dissolution. Applicable corporate and tax obligations should continue to be monitored and completed during the pending period." },
+      { question: "Is deregistration the same as members' voluntary liquidation?", answer: "No. Deregistration is a streamlined route for an eligible defunct solvent company with no outstanding liabilities. A formal winding-up route may be more appropriate where assets, distributions or complexity require a liquidator." },
+      { question: "How long does Hong Kong company deregistration take?", answer: "There is no guaranteed universal timeline. Tax clearance, unresolved filings, Registry review, Gazette procedures, objections and inaccurate information can all affect completion." }
+    ]
   }
 ];
