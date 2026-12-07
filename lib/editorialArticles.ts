@@ -5917,5 +5917,150 @@ ${siteUrl}/blog/hong-kong-company-deregistration-guide-2026
       { question: "Is deregistration the same as members' voluntary liquidation?", answer: "No. Deregistration is a streamlined route for an eligible defunct solvent company with no outstanding liabilities. A formal winding-up route may be more appropriate where assets, distributions or complexity require a liquidator." },
       { question: "How long does Hong Kong company deregistration take?", answer: "There is no guaranteed universal timeline. Tax clearance, unresolved filings, Registry review, Gazette procedures, objections and inaccurate information can all affect completion." }
     ]
+  },
+  {
+    slug: "singapore-company-annual-compliance-guide-2026",
+    title: "Singapore Company Annual Compliance in 2026: ACRA, Tax and Accounting Checklist",
+    metaTitle: "Singapore Company Annual Compliance | 2026 Guide",
+    description: "Manage Singapore company annual compliance with a practical checklist for accounting, AGM decisions, ACRA annual returns, ECI, corporate tax and record updates.",
+    summary: "A foreign-owned Singapore company must coordinate corporate records, financial statements, AGM requirements, ACRA annual returns and IRAS tax filings even when it is inactive. This guide maps the annual compliance cycle and the 2026 filing changes without treating incorporation, accounting and tax as separate calendars.",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    category: "Singapore Company Compliance",
+    readingTime: "12 min read",
+    keyword: "Singapore company annual compliance",
+    longTailKeywords: [
+      "Singapore annual return filing ACRA",
+      "Singapore company annual compliance checklist",
+      "Singapore company tax filing for foreigners",
+      "Singapore ECI filing deadline",
+      "Singapore AGM annual return requirements",
+      "Singapore dormant company annual filing",
+      "Singapore company financial statements requirements",
+      "foreign-owned Singapore company compliance"
+    ],
+    imageAlt: "Singapore company annual compliance calendar covering ACRA annual returns accounts AGM ECI and corporate tax",
+    relatedServiceHrefs: ["/services/singapore-company-registration", "/services/accounting-services", "/services/tax-consulting", "/services/corporate-legal-advisory"],
+    relatedArticleSlugs: ["singapore-resident-director-requirements-foreign-founders-2026", "hong-kong-company-annual-compliance-guide-2026", "us-llc-annual-compliance-foreign-owners-2026", "china-annual-compliance-checklist-2026"],
+    facebookPost: `New 2026 Guide from ZYS Advisory
+
+Singapore Company Annual Compliance
+
+Incorporation is only the start. Our new checklist connects bookkeeping, financial statements, AGM decisions, ACRA annual returns, ECI, corporate income tax and the 2026 Bizfile confirmation changes for foreign-owned companies.
+
+Read the guide:
+${siteUrl}/blog/singapore-company-annual-compliance-guide-2026
+
+#SingaporeCompany #AnnualCompliance #CorporateTax #Accounting #ZYSAdvisory`,
+    sections: [
+      {
+        heading: "Build one annual compliance calendar",
+        paragraphs: [
+          "Singapore company annual compliance is a connected cycle, not a single annual-return filing. Bookkeeping and year-end closing support financial statements, tax estimates and corporate tax returns; corporate records and financial information support the ACRA annual return.",
+          "Map obligations from the financial year end rather than the incorporation anniversary alone. Record the company's type, financial year end, listing status, audit and financial-statement position, AGM status, tax profile, GST status and responsible officers.",
+          "Foreign shareholders may appoint service providers, but directors remain responsible for ensuring that filings and records are accurate and timely. Use a shared calendar with evidence owners and review dates rather than relying on reminder emails."
+        ],
+        links: [{ href: "https://www.acra.gov.sg/manage/companies/overview/", label: "ACRA overview of managing a company" }, { href: "/services/singapore-company-registration", label: "Coordinate Singapore company compliance" }]
+      },
+      {
+        heading: "Maintain accurate ACRA and corporate records",
+        paragraphs: [
+          "Review the registered office, directors, company secretary, chief executive officer where applicable, members, share capital, controllers and nominee arrangements. Changes may require event-driven filings before the annual return is due.",
+          "ACRA's changes effective from 20 October 2026 require annual-return filers to confirm that the latest particulars for directors, CEOs, secretaries, auditors and relevant members are accurate, and the form asks whether anyone performs the CEO role.",
+          "Update Bizfile information before filing the annual return instead of using the return to conceal stale records. Keep signed resolutions, registers, share documents and appointment or resignation evidence consistent with the public record."
+        ],
+        links: [{ href: "https://www.acra.gov.sg/news-events/news-announcements/commencement-of-key-changes-under-the-corporate-and-accounting-laws--amendment--act-2025-on-20-october-2026/", label: "ACRA: annual-return changes effective October 2026" }]
+      },
+      {
+        heading: "Close the books and prepare financial statements",
+        paragraphs: [
+          "Reconcile bank accounts, sales, expenses, payroll, director and shareholder balances, fixed assets, inventory, receivables, payables and taxes through the financial year end. Document unusual or related-party transactions and obtain missing invoices and contracts.",
+          "Determine the applicable Singapore financial reporting framework and whether the company qualifies for audit exemption. Audit exemption does not remove the duty to keep proper accounting records or prepare financial statements where required.",
+          "Approve year-end adjustments through a controlled process and preserve working papers supporting material balances. Avoid treating tax computation as a substitute for statutory accounts."
+        ],
+        links: [{ href: "/services/accounting-services", label: "Prepare annual accounts and reconciliations" }]
+      },
+      {
+        heading: "Assess AGM requirements and member approvals",
+        paragraphs: [
+          "Determine whether the company must hold an annual general meeting, qualifies for an exemption or has dispensed with holding AGMs under the applicable rules. An exemption from a physical meeting does not eliminate the underlying financial-reporting and member-information obligations.",
+          "Prepare the directors' approvals, financial statements, member communications and written resolutions or meeting materials required for the chosen route. Record the date and authority consistently in the annual return.",
+          "If accounts are not ready, do not invent an AGM date or approve incomplete statements. Escalate delays early and assess the formal extension or rectification options rather than allowing filings to contradict the corporate records."
+        ]
+      },
+      {
+        heading: "File the ACRA annual return",
+        paragraphs: [
+          "Every live Singapore company must file an annual return with ACRA, including an inactive or dormant company, unless a specific legal position changes that obligation. The return maintains public information and is separate from the IRAS tax return.",
+          "For a non-listed company, ACRA states that the standard annual-return deadline is linked to the financial year end; special rules can apply where the company has a share capital and an overseas branch register. Confirm the current due date shown in Bizfile rather than relying on a generic anniversary reminder.",
+          "Review company particulars, officers, members, shares, financial-statement requirements and AGM information before submission. Download and archive the filed return and payment confirmation."
+        ],
+        links: [{ href: "https://www.acra.gov.sg/manage/companies/legal-requirements-common-offences/filing-annual-returns-companies/deadline-requirements/", label: "ACRA annual-return deadlines and requirements" }, { href: "https://www.acra.gov.sg/manage/companies/legal-requirements-common-offences/filing-annual-returns-companies/steps-to-file/", label: "ACRA steps to file an annual return" }]
+      },
+      {
+        heading: "Prepare and file Estimated Chargeable Income",
+        paragraphs: [
+          "Estimated Chargeable Income, or ECI, is an estimate of taxable profits after tax-allowable expenses. IRAS generally requires filing within three months after the financial year end unless the company qualifies for the filing waiver or is specifically not required to file.",
+          "For the current waiver, IRAS states that both the revenue threshold and nil-ECI condition must be met. Confirm the current thresholds for the relevant year rather than carrying forward an old waiver assumption.",
+          "Prepare the estimate from closed or reliably forecast accounts, document tax adjustments and obtain director approval. Early filing may affect available instalment arrangements where the company meets the conditions, but no cash-flow benefit should be promised without checking the actual filing and GIRO position."
+        ],
+        links: [{ href: "https://www.iras.gov.sg/taxes/corporate-income-tax/estimated-chargeable-income-%28eci%29-filing", label: "IRAS Estimated Chargeable Income guidance" }]
+      },
+      {
+        heading: "File the corporate income tax return",
+        paragraphs: [
+          "Identify whether the company should file Form C-S, Form C-S (Lite), Form C or the applicable dormant-company return. Eligibility depends on the company's facts and current IRAS requirements, not simply on its size or lack of profit.",
+          "The YA 2026 filing season required company tax returns by 30 November 2026 unless a waiver applied, including companies that had no business or incurred a loss in the relevant financial year. Future years should be checked against the then-current IRAS filing notice and guidance.",
+          "Reconcile the return to financial statements, ECI, withholding records, related-party disclosures, capital allowances and tax schedules. Directors remain responsible for accurate and timely filing even where a tax agent is engaged."
+        ],
+        links: [{ href: "https://www.iras.gov.sg/taxes/corporate-income-tax/basics-of-corporate-income-tax/corporate-income-tax-filing-season-2026", label: "IRAS corporate income tax filing season 2026" }, { href: "/services/tax-consulting", label: "Coordinate Singapore corporate tax filing" }]
+      },
+      {
+        heading: "Review GST, payroll and withholding obligations",
+        paragraphs: [
+          "Confirm whether GST registration, returns, invoicing and payment obligations apply and whether turnover or business changes require a registration review. Reconcile GST returns to sales, purchases and the general ledger.",
+          "Review payroll reporting, employee tax clearance where relevant, Central Provident Fund matters and benefits. Foreign-owned does not mean employee obligations are handled outside Singapore.",
+          "Assess withholding tax on payments to non-residents, including certain interest, royalty, service or technical-fee arrangements. Link the review to contracts, payment dates and tax-treaty evidence rather than relying only on account descriptions."
+        ]
+      },
+      {
+        heading: "Manage related-party and cross-border transactions",
+        paragraphs: [
+          "Document services, loans, royalties, procurement and other transactions with shareholders and group companies. Agreements, invoices, evidence of benefit and pricing support should match the actual conduct.",
+          "Review transfer-pricing documentation obligations and the consistency of related-party disclosures in accounts and tax filings. A management fee booked at year end without scope, evidence or allocation support creates avoidable risk.",
+          "Where the Singapore company interacts with a China affiliate, assess both jurisdictions rather than assuming one agreement and one invoice settle tax, foreign-exchange and deductibility questions on both sides."
+        ],
+        links: [{ href: "/blog/china-related-party-service-agreements-transfer-pricing-2026", label: "China related-party service and transfer-pricing guide" }]
+      },
+      {
+        heading: "Do not ignore dormant or inactive companies",
+        paragraphs: [
+          "ACRA requires annual returns while the company remains live, including for inactive or dormant companies. IRAS filing may also continue unless the company qualifies for and obtains the relevant waiver or files through the applicable dormant route.",
+          "Keep the registered office, secretary, resident director, controllers information and records current. A company with no bank transactions can still incur filing fees, penalties and officer risk.",
+          "If the company will not resume business, compare continued maintenance with a lawful strike-off or winding-up plan. Do not simply stop filing and wait for enforcement."
+        ],
+        links: [{ href: "/blog/singapore-resident-director-requirements-foreign-founders-2026", label: "Singapore resident director requirements" }]
+      },
+      {
+        heading: "Use a Singapore annual-compliance checklist and request support",
+        paragraphs: [
+          "Prepare the Bizfile profile, financial year end, officer and shareholder records, registers, resolutions, bookkeeping, bank reconciliations, financial statements, audit assessment, AGM position, annual-return status, ECI, corporate tax, GST, payroll and related-party records.",
+          "ZYS Advisory can coordinate cross-border document readiness, accounting, tax and group-company workstreams with qualified Singapore corporate-secretarial, accounting, audit and tax professionals.",
+          "Request a scoped consultation through the contact form, WhatsApp or info@zysadvisory.com. Do not send Singpass, Corppass, banking credentials or full identity records in an unsecured first message.",
+          "Reviewed December 7, 2026 against current ACRA annual-return guidance, ACRA's October 2026 filing changes and current IRAS ECI and YA 2026 corporate-tax guidance linked above. Confirm the company's financial year end, status and exemptions before acting."
+        ],
+        links: [{ href: "/contact", label: "Request a Singapore company annual compliance consultation" }]
+      }
+    ],
+    faqs: [
+      { question: "Must every Singapore company file an annual return?", answer: "Every live Singapore company must generally file an annual return with ACRA, including inactive or dormant companies. Confirm any specific legal exception for the company." },
+      { question: "Is the ACRA annual return the same as the IRAS tax return?", answer: "No. The ACRA annual return updates corporate information, while ECI and the corporate income tax return are separate IRAS obligations." },
+      { question: "When does a non-listed Singapore company file its annual return?", answer: "The filing deadline is linked to the financial year end and company circumstances. ACRA generally states seven months after FYE for a non-listed company, with special rules for certain overseas branch-register cases." },
+      { question: "When is ECI due?", answer: "IRAS generally requires ECI within three months after the financial year end unless the company qualifies for the current filing waiver or is specifically not required to file." },
+      { question: "Does a dormant Singapore company still have filing duties?", answer: "Yes. ACRA annual returns continue while the company is live, and tax filing can continue unless IRAS grants or recognises the applicable waiver or dormant filing route." },
+      { question: "Does audit exemption remove the need for accounts?", answer: "No. Audit exemption and the duty to maintain proper accounting records or prepare required financial statements are different issues." },
+      { question: "What changed in Singapore annual returns in October 2026?", answer: "ACRA requires filers to confirm updated officer and relevant member particulars and to indicate whether anyone performs the CEO role." },
+      { question: "Can a foreign shareholder manage compliance without a Singapore adviser?", answer: "The company can allocate work appropriately, but directors remain responsible. Foreign-owned companies should ensure local corporate, accounting and tax requirements are covered by competent people." }
+    ]
   }
 ];
