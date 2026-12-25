@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
@@ -41,34 +41,21 @@ const slides = [
 
 export function HomeHeroCarousel() {
   const [active, setActive] = useState(0);
-  const [paused, setPaused] = useState(false);
-
-  useEffect(() => {
-    if (paused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-    const timer = window.setInterval(() => {
-      setActive((current) => (current + 1) % slides.length);
-    }, 6500);
-
-    return () => window.clearInterval(timer);
-  }, [paused]);
-
   const goTo = (index: number) => setActive((index + slides.length) % slides.length);
 
   return (
     <section
       aria-roledescription="carousel"
       aria-label="ZYS Advisory services"
-      className="relative overflow-hidden border-b border-line bg-[#eef3f1]"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
+      className="relative overflow-hidden border-b border-line bg-[#f5f4f0]"
     >
-      <div className="relative min-h-[620px] md:min-h-[650px]">
+      <div className="grid">
         {slides.map((slide, index) => (
           <div
             key={slide.title}
             aria-hidden={active !== index}
-            className={`absolute inset-0 transition-opacity duration-700 ${
+            inert={active !== index}
+            className={`relative col-start-1 row-start-1 flex motion-safe:transition-opacity motion-safe:duration-500 ${
               active === index ? "z-10 opacity-100" : "pointer-events-none opacity-0"
             }`}
           >
@@ -80,43 +67,36 @@ export function HomeHeroCarousel() {
               className={`object-cover ${slide.position}`}
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-white/82 md:hidden" />
-            <div
-              className="absolute inset-0 hidden md:block"
-              style={{
-                background:
-                  "linear-gradient(90deg, rgba(247,250,249,0.98) 0%, rgba(247,250,249,0.94) 34%, rgba(247,250,249,0.78) 56%, rgba(247,250,249,0.28) 76%, rgba(247,250,249,0.06) 100%)"
-              }}
-            />
-            <div className="container-shell relative flex min-h-[620px] items-center pb-24 pt-16 md:min-h-[650px] md:pb-28 md:pt-20">
-              <div className="min-w-0 max-w-[680px]">
-                <p className="text-xs font-bold uppercase text-evergreen md:text-sm">
+            <div className="absolute inset-0 bg-[#182321]/85 md:bg-[linear-gradient(90deg,#182321_0%,rgba(24,35,33,.96)_30%,rgba(24,35,33,.87)_47%,rgba(24,35,33,.16)_82%)]" />
+            <div className="container-shell relative flex min-h-[460px] items-center py-12 md:min-h-[550px] md:py-16">
+              <div className="min-w-0 max-w-[560px] md:max-w-[54%]">
+                <p className="flex items-center gap-3 text-xs font-bold uppercase text-[#ead39f] before:h-px before:w-6 before:bg-current md:text-sm">
                   {slide.eyebrow}
                 </p>
                 {index === 0 ? (
-                  <h1 className="mt-5 break-words text-[34px] font-bold leading-[1.1] text-ink sm:text-4xl md:text-6xl">
+                  <h1 className="mt-5 break-words text-[34px] font-bold leading-[1.1] text-white md:text-5xl">
                     {slide.title}
                   </h1>
                 ) : (
-                  <p role="heading" aria-level={2} className="mt-5 break-words text-[34px] font-bold leading-[1.1] text-ink sm:text-4xl md:text-6xl">
+                  <p role="heading" aria-level={2} className="mt-5 break-words text-[34px] font-bold leading-[1.1] text-white md:text-5xl">
                     {slide.title}
                   </p>
                 )}
-                <p className="mt-6 max-w-xl break-words text-base font-medium leading-7 text-[#34423f] md:text-lg md:leading-8">
+                <p className="mt-6 max-w-xl break-words text-base leading-7 text-white/90 md:text-lg md:leading-8">
                   {slide.text}
                 </p>
                 <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                   <TrackedLink
                     href={slide.primary.href}
                     source={`home_hero_slide_${index + 1}`}
-                    className="focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-sm bg-evergreen px-5 py-3 text-sm font-semibold text-white transition hover:bg-ink"
+                    className="focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-sm bg-[#ead39f] px-5 py-3 text-sm font-semibold text-ink transition hover:bg-white"
                   >
                     {slide.primary.label}
                     <ArrowRight aria-hidden="true" className="h-4 w-4" />
                   </TrackedLink>
                   <Link
                     href={slide.secondary.href}
-                    className="focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-sm border border-ink/25 bg-white/80 px-5 py-3 text-sm font-semibold text-ink transition hover:border-gold hover:bg-white"
+                    className="focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-sm border border-white/60 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/15"
                   >
                     {slide.secondary.label}
                     <ArrowRight aria-hidden="true" className="h-4 w-4" />
@@ -128,7 +108,7 @@ export function HomeHeroCarousel() {
         ))}
       </div>
 
-      <div className="absolute inset-x-0 bottom-0 z-20 border-t border-ink/10 bg-white/88 backdrop-blur">
+      <div className="relative border-t border-ink/10">
         <div className="container-shell flex min-h-16 items-center justify-between gap-4">
           <div className="flex items-center gap-2" aria-label="Choose banner slide">
             {slides.map((slide, index) => (
@@ -137,11 +117,11 @@ export function HomeHeroCarousel() {
                 type="button"
                 aria-label={`Show slide ${index + 1}: ${slide.eyebrow}`}
                 aria-current={active === index ? "true" : undefined}
-                className={`h-1.5 rounded-full transition-all ${
-                  active === index ? "w-10 bg-gold" : "w-5 bg-line hover:bg-graphite/40"
+                className={`focus-ring grid h-10 w-9 place-items-center rounded-sm text-xs font-semibold transition-colors ${
+                  active === index ? "bg-ink text-white" : "text-graphite hover:bg-white"
                 }`}
                 onClick={() => goTo(index)}
-              />
+              >0{index + 1}</button>
             ))}
           </div>
           <div className="flex items-center gap-2">
