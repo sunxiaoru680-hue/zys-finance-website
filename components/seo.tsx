@@ -14,7 +14,8 @@ export const businessHours = "Monday to Friday, 9:00 AM - 6:00 PM China Standard
 export const siteUrl = "https://www.zysadvisory.com";
 export const ogImage = "/images/global-finance-consulting-hero.png";
 export const facebookUrl = process.env.NEXT_PUBLIC_FACEBOOK_URL || "https://www.facebook.com/zysadvisory/";
-export const linkedInUrl = process.env.NEXT_PUBLIC_LINKEDIN_URL || "https://www.linkedin.com/company/zys-advisory";
+export const linkedInUrl = process.env.NEXT_PUBLIC_LINKEDIN_URL || "https://www.linkedin.com/company/zys-advisory/";
+export const youtubeUrl = process.env.NEXT_PUBLIC_YOUTUBE_URL || "https://www.youtube.com/channel/UCZ1IK789H1u53cGCp9aavag";
 export const socialSharingTitle = companyName;
 export const socialSharingDescription = "Professional Business Registration, Accounting, Tax, Visa and Global Corporate Services.";
 export const whatsappQrImage = "/images/whatsapp-business-qr.webp";
@@ -156,7 +157,7 @@ export function organizationSchema() {
       availableLanguage: ["English", "Chinese"],
       areaServed: ["China", "Hong Kong", "Singapore", "United States", "Dubai", "International"]
     },
-    sameAs: [siteUrl, facebookUrl, linkedInUrl],
+    sameAs: [siteUrl, facebookUrl, linkedInUrl, youtubeUrl],
     knowsAbout: coreKeywords
   };
 }

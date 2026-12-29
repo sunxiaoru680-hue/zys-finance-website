@@ -1,6 +1,6 @@
 "use client";
 
-import { facebookUrl, linkedInUrl } from "@/components/seo";
+import { facebookUrl, linkedInUrl, youtubeUrl } from "@/components/seo";
 import { trackSocialClick } from "@/components/analytics";
 
 type SocialIconsProps = {
@@ -25,6 +25,14 @@ function LinkedInIcon() {
   );
 }
 
+function YouTubeIcon() {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor">
+      <path fillRule="evenodd" d="M21.58 7.2a2.7 2.7 0 0 0-1.9-1.91C17.99 4.83 12 4.83 12 4.83s-5.99 0-7.68.46A2.7 2.7 0 0 0 2.42 7.2C2 8.9 2 12 2 12s0 3.1.42 4.8a2.7 2.7 0 0 0 1.9 1.91c1.69.46 7.68.46 7.68.46s5.99 0 7.68-.46a2.7 2.7 0 0 0 1.9-1.91C22 15.1 22 12 22 12s0-3.1-.42-4.8ZM10 15.15l5.2-3.15L10 8.85v6.3Z" clipRule="evenodd" />
+    </svg>
+  );
+}
+
 export function SocialIcons({ className = "", tone = "dark", showLabel = false }: SocialIconsProps) {
   const baseClass =
     tone === "light"
@@ -33,11 +41,12 @@ export function SocialIcons({ className = "", tone = "dark", showLabel = false }
 
   const links = [
     { href: facebookUrl, label: "Facebook", icon: <FacebookIcon /> },
-    { href: linkedInUrl, label: "LinkedIn", icon: <LinkedInIcon /> }
+    { href: linkedInUrl, label: "LinkedIn", icon: <LinkedInIcon /> },
+    { href: youtubeUrl, label: "YouTube", icon: <YouTubeIcon /> }
   ];
 
   return (
-    <div className={`flex items-center gap-2 ${className}`}>
+    <div className={`flex flex-wrap items-center gap-2 ${className}`}>
       {links.map((link) => (
         <a
           key={link.label}
