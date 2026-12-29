@@ -5,6 +5,290 @@ const published = "2026-11-19";
 
 export const professionalArticles: EditorialArticle[] = [
   {
+    "slug": "china-wfoe-pre-registration-readiness-checklist",
+    "title": "Before You Register a WFOE in China: 8 Decisions Foreign Investors Should Make",
+    "metaTitle": "China WFOE Pre-Registration Checklist | ZYS Advisory",
+    "description": "Prepare for WFOE registration in China with eight practical decisions on ownership, business scope, address, capital, documents, banking, tax and work permits.",
+    "summary": "Before filing for a wholly foreign-owned enterprise (WFOE) in mainland China, test whether your proposed entity can carry out your first real transaction. This decision checklist helps founders identify what is ready, what needs local confirmation and what to resolve before they commit money.",
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "category": "China Market Entry",
+    "readingTime": "8 min read",
+    "keyword": "China WFOE pre-registration checklist",
+    "longTailKeywords": [
+      "WFOE registration preparation China",
+      "foreign investor company setup checklist",
+      "China company registration before applying"
+    ],
+    "imageAlt": "ZYS Advisory practical WFOE pre-registration decision checklist for foreign investors",
+    "relatedServiceHrefs": [
+      "/services/wfoe-registration",
+      "/services/company-registration-in-china",
+      "/services/accounting-services",
+      "/services/china-visa-service"
+    ],
+    "relatedArticleSlugs": [
+      "wfoe-registration-guide",
+      "china-wfoe-registered-capital-requirements-2026",
+      "china-registered-address-requirements-2026",
+      "china-business-license-scope-examples-2026"
+    ],
+    "facebookPost": "Planning a WFOE in China? Before spending money on registration, work through eight commercial decisions that affect your first invoice, bank account and ongoing compliance. Read the practical guide at https://www.zysadvisory.com/blog/china-wfoe-pre-registration-readiness-checklist.",
+    "sections": [
+      {
+        "heading": "Start with your first business transaction",
+        "paragraphs": [
+          "Instead of asking only how quickly a China company can be registered, describe what you want the company to do in its first three months. A sourcing business that purchases and exports goods, a consultancy serving Chinese customers and a manufacturer employing staff will need different operating arrangements. The registration should reflect the real business, not a standard package selected before the facts are known.",
+          "Use a simple readiness test: can you identify the contracting party, the products or services, where the work takes place, how money arrives and leaves, and who will keep the records? If any answer is uncertain, resolve that question before filing. The eight decisions below are designed to make the registration conversation practical."
+        ]
+      },
+      {
+        "heading": "1. Decide who will own the company and make decisions",
+        "paragraphs": [
+          "A WFOE is the familiar business term for a company wholly owned by foreign investors. For a newly established mainland Chinese limited liability company, decide whether the investor will be an individual or an existing overseas company. This choice affects the ownership documents, internal approval process, funding arrangements and bank identification requirements.",
+          "Draw a one-page ownership chart showing the direct shareholders, ownership percentages and ultimate individuals who control the business. Agree who will act as legal representative and who will be authorised to approve contracts and payments. Where there are several owners, establish a written decision process rather than relying on informal arrangements."
+        ]
+      },
+      {
+        "heading": "2. Match your business activities to the permitted scope",
+        "paragraphs": [
+          "List what the company will actually sell, make, import, export or provide. A foreign-investment access check is separate from checking business licensing requirements. Activities outside the foreign investment negative list generally follow national treatment, subject to other applicable laws and sector rules; restricted activities must satisfy the relevant conditions, and prohibited activities cannot be entered.",
+          "For example, a foreign-owned trading company intending to arrange procurement is not necessarily ready to operate a factory. Check whether a proposed premises fits the activity and whether additional permission is needed before or after registration. A business license alone is not authority to conduct every regulated activity."
+        ]
+      },
+      {
+        "heading": "3. Choose a city and registered address before signing a lease",
+        "paragraphs": [
+          "Compare cities based on where you intend to operate: customer and supplier location, staff requirements, logistics, costs, premises suitability and practical access to banking and local service providers. A low-cost registration address can become expensive if you later discover it is unsuitable for the intended activities.",
+          "Ask the landlord or address provider for evidence of the premises and its permitted use; confirm the proposed registration with the relevant local authority before making a non-refundable payment. Determine whether you will need a physical office, warehouse, production site or a compliant shared address. Local registration and licensing practices can differ."
+        ]
+      },
+      {
+        "heading": "4. Choose registered capital you can realistically contribute",
+        "paragraphs": [
+          "Prepare a twelve-month expense estimate covering rent, staff, inventory, professional support, taxes and expected working capital. Registered capital is not a registration fee. It is a shareholder commitment, and an unusually large figure may create obligations the investor cannot meet.",
+          "Article 47 of China's revised Company Law generally requires shareholders of newly established limited liability companies to complete their subscribed contributions within five years after formation, according to their articles of association. Special laws and regulatory rules can set different requirements for particular sectors. Agree the capital amount, source of funds and payment schedule with the responsible advisers before submitting the application."
+        ]
+      },
+      {
+        "heading": "5. Build a document readiness list before you travel",
+        "paragraphs": [
+          "Individual and corporate shareholders require different documentation. A natural-person investor may need a passport and identity verification; a corporate investor may need incorporation records, authorised resolutions, representative documents and evidence of ownership. The local registration authority determines the documents and acceptable authentication or translation methods.",
+          "Do not assume a scan, notarisation or apostille will always be sufficient. Obtain the current checklist for the relevant jurisdiction and shareholder country, and identify which original documents, signatures or personal appearances are needed. Keep sensitive identity documents in a secure channel, not an initial website inquiry, and book travel only after confirming the expected procedure."
+        ]
+      },
+      {
+        "heading": "6. Plan how your bank account and first payment will work",
+        "paragraphs": [
+          "Prepare an outline of expected transaction sizes, currencies, trading partners, source of funds and commercial purpose. For a trading company, a prospective supplier contract and a sample invoice can help explain the planned flow. For a service company, a clear agreement and description of the work are useful.",
+          "Discuss identification and account-opening requirements with the intended bank. A company registration does not automatically lead to an approved account: banks make their own customer due diligence and risk assessments. Identify the authorised signatories and approvers before the company starts handling money. Build time into the plan for bank questions and any applicable foreign exchange procedures."
+        ]
+      },
+      {
+        "heading": "7. Budget for tax, bookkeeping and invoicing from the beginning",
+        "paragraphs": [
+          "Separate your initial formation budget from recurring compliance costs. Agree who will maintain the books, collect contracts and bank records, manage tax filings, review invoices and prepare periodic reporting. If you expect few or no transactions at first, confirm whether declarations remain due rather than assuming that inactivity removes obligations.",
+          "Before the first sale, determine whether you will need to issue Chinese tax invoices (fapiao), how the invoice and contract records will be retained, and how expenses and supplier payments will be supported. Import or export businesses should also plan relevant customs and trade procedures. Schedule the handover from registration to accounting instead of treating it as a new project after the license is issued."
+        ]
+      },
+      {
+        "heading": "8. Review work permit and residence requirements separately",
+        "paragraphs": [
+          "Ownership of a China company is not by itself permission for a foreign founder to work in China. Foreign individuals working in mainland China generally need the appropriate work permit and work-type residence permit; eligibility and procedures depend on the applicant's circumstances and the employing entity.",
+          "If your objective is to move to China and work through the company, discuss the applicant's background and planned role before choosing the registration timeline. Do not pay for an application on the assumption that incorporating a company guarantees immigration approval.",
+          "If you will manage the business from overseas, distinguish ownership from employment and confirm what activities you may undertake during any planned visit."
+        ]
+      },
+      {
+        "heading": "A practical checklist before you authorise filing",
+        "paragraphs": [
+          "Write these items on one page and mark each as ready, needs confirmation or not applicable: (1) shareholder details and ownership chart; (2) activity descriptions and sector eligibility; (3) target city and address evidence; (4) realistic funding and registered capital; (5) document authentication and signatures; (6) bank and payment flow; (7) bookkeeping, tax and invoice plans; (8) founder employment and residence needs.",
+          "Proceed when the company structure and important dependencies have been confirmed. For outstanding matters, assign an owner and a due date. For example, verify premises suitability before paying a lease deposit, confirm the intended activity before finalising the business scope, and obtain the bank's checklist before booking an overseas shareholder's visit.",
+          "The business license is a milestone, not the end of the implementation plan. Schedule a handover to banking, records, finance and licensing support, and ensure authorisations and recurring deadlines are clearly assigned."
+        ]
+      },
+      {
+        "heading": "Discuss your WFOE plan with ZYS Advisory",
+        "paragraphs": [
+          "ZYS Advisory offers a free 15–20 minute initial consultation to discuss your intended China business, ownership structure, preferred location and next steps. Share a brief description of what you want to do, your target city (if decided), shareholder type and desired launch date. You do not need to provide passport or bank documents for this first discussion.",
+          "We can help you identify which matters to check before registration, and clarify the potential scope of registration, address support, accounting, tax, bank account assistance, relevant licensing and work permit coordination. Specific fees, timing and service scope are confirmed after reviewing your situation. Registration, bank account and immigration outcomes remain subject to the responsible authorities and institutions."
+        ],
+        "links": [
+          {
+            "href": "/contact",
+            "label": "Book your free 15–20 minute initial consultation"
+          },
+          {
+            "href": "/services/wfoe-registration",
+            "label": "Explore WFOE registration support"
+          }
+        ]
+      },
+      {
+        "heading": "Official references and scope of this guidance",
+        "paragraphs": [
+          "This general business planning guide reflects official sources checked on December 25, 2026. Consult the relevant registration authority, bank or immigration authority for the requirements that apply to your exact circumstances. The official Chinese-language legal text controls where translations differ."
+        ],
+        "links": [
+          {
+            "href": "https://www.samr.gov.cn/xyjgs/flfg/art/2024/art_d4e84936a8a744f8928ac7aec7594345.html",
+            "label": "State Administration for Market Regulation – Company Law, including Article 47"
+          },
+          {
+            "href": "https://english.shanghai.gov.cn/en-EstablishaCompany/20261221/39e6dfa699924aaab6b822e6cda92b23.html",
+            "label": "Shanghai Government – foreign investment and market access FAQs"
+          },
+          {
+            "href": "https://english.www.gov.cn/news/202411/01/content_WS67246ca0c6d0868f4e8ec837.html",
+            "label": "State Council – 2024 foreign investment negative list update"
+          },
+          {
+            "href": "https://english.shanghai.gov.cn/en-FAQS-WorkinShanghai/20231212/01e447daca624101804f5dc96c79d26b.html",
+            "label": "Shanghai Government – legal employment requirements for foreign nationals"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a foreign individual own 100% of a China company?",
+        "answer": "Often yes, if the intended activity permits full foreign ownership and the applicant satisfies applicable requirements. Confirm the business scope and sector rules first."
+      },
+      {
+        "question": "Do I need to pay my registered capital before applying?",
+        "answer": "For many newly established limited liability companies, subscribed capital is paid within the applicable contribution deadline, generally five years under Article 47. Sector-specific rules may differ."
+      },
+      {
+        "question": "Can I open a business bank account immediately after registration?",
+        "answer": "The business license is important for bank onboarding, but the bank applies its own checks and may request documents or interviews. Neither approval nor timing is guaranteed."
+      },
+      {
+        "question": "Does registering a WFOE give me a Chinese work visa?",
+        "answer": "No. Work authorisation and work-type residence permission are separate processes and depend on eligibility and the competent authorities."
+      },
+      {
+        "question": "What information should I bring to the initial consultation?",
+        "answer": "Your intended activity, target city, shareholder type, estimated operating budget and desired timeline are sufficient for a first discussion. Sensitive identity and bank files are not needed for the first inquiry."
+      }
+    ]
+  },
+  {
+    "slug": "china-corporate-bank-account-preparation-checklist",
+    "title": "Opening a Corporate Bank Account in China: A Practical Checklist for Foreign Investors",
+    "metaTitle": "China Corporate Bank Account Checklist for Foreign Investors",
+    "description": "Preparing a China company bank account? Learn how to organize ownership documents, payment flows, address records and the bank's verification requirements before applying.",
+    "summary": "Prepare ownership records, map expected payments and confirm branch requirements before opening your company’s first bank account in China.",
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "category": "Corporate Banking",
+    "readingTime": "5 min read",
+    "keyword": "China corporate bank account checklist",
+    "imageAlt": "Corporate bank account preparation checklist for foreign investors in China",
+    "relatedServiceHrefs": [
+      "/services/wfoe-registration",
+      "/services/accounting-services"
+    ],
+    "relatedArticleSlugs": [
+      "china-wfoe-pre-registration-readiness-checklist"
+    ],
+    "facebookPost": "",
+    "sections": [
+      {
+        "heading": "1. Start with the actual business activity",
+        "paragraphs": [
+          "A Chinese business licence is an important milestone, but a foreign-invested company still needs a workable plan for receiving payments, paying suppliers, recording expenses and funding operations. Bank account opening is a separate process. A bank may ask for evidence about the company's owners, business activity and the reason for each type of account. Start collecting that information while planning the company, rather than waiting until the first customer payment is due.",
+          "Write a short operational description in plain language. For a trading business, identify the products, the origin of goods, typical suppliers and markets. For a consulting company, describe the services, the clients and the way contracts and invoices will be issued. For a subsidiary of an overseas business, explain why it is being established in China and how it relates to the parent company.",
+          "A practical one-page memo might contain:",
+          "• the planned city and address;",
+          "• the main products or services and estimated launch date;",
+          "• whether customers and suppliers are located in China or overseas;",
+          "• expected payment currencies and approximate transaction patterns;",
+          "• whether the company needs to receive shareholder funding, trade receipts or both;",
+          "• who will be responsible for banking and financial approvals.",
+          "Use realistic estimates if the company has not yet started trading. Avoid inventing contracts, revenue or customers. The bank may ask for additional evidence depending on its due diligence review. The DBS China account opening form illustrates how an application distinguishes business activity, address and intended account usage."
+        ],
+        "links": [
+          {
+            "label": "DBS China account opening form",
+            "href": "https://www.dbs.com.cn/documents/1055220/285626501/Account_Opening_Form.pdf/dfa426b6-77a8-76bc-7e52-0ec34b1303eb?t=1732102421868"
+          }
+        ]
+      },
+      {
+        "heading": "2. Assemble a consistent document file",
+        "paragraphs": [
+          "Ask the selected bank branch for its current checklist. Common starting documents include the Chinese business licence, governance records such as articles of association or authorization documents, identity and contact information for the legal representative and authorized personnel, and records identifying the company's ownership or beneficial owners. Requirements can differ by shareholder structure and bank.",
+          "If the shareholder is another company, prepare a simple ownership chart showing the entities and people relevant to the requested verification. Keep the company name, registration number, address and names of responsible persons consistent across records. Confirm whether external documents require translation or authentication before ordering those services.",
+          "The Beijing government guide for foreign-funded enterprises describes its business registration process and the option to arrange a bank-account appointment. It explains that the participating bank will contact the applicant to specify required materials. Local arrangements vary elsewhere.",
+          "Protect passports, identification, banking records and ownership documentation. A first consultation only needs a summary of the company and its activity; share sensitive documents through a suitable secure channel when necessary."
+        ],
+        "links": [
+          {
+            "label": "Beijing government guide for foreign-funded enterprises",
+            "href": "https://english.beijing.gov.cn/investinginbeijing/Start_Your_Business/foreign_funded_enterprises/"
+          }
+        ]
+      },
+      {
+        "heading": "3. Map your accounts to your payments",
+        "paragraphs": [
+          "Do not assume one account will cover every transaction. A RMB basic account is relevant for routine operations, while foreign currency arrangements vary according to whether funds relate to trading receipts, capital contributions or other purposes. Industrial Bank's corporate RMB account guide explains the different RMB settlement account categories and the basic account's day-to-day function. HSBC China’s account FAQ distinguishes various foreign-currency and RMB account uses.",
+          "Before selecting a bank, ask whether it supports the currencies, payment routes, settlement needs, banking languages and company authorization arrangements your business requires. Confirm the current rules with the bank, especially for cross-border transactions. The bank's product and regulatory requirements may change."
+        ],
+        "links": [
+          {
+            "label": "Industrial Bank's corporate RMB account guide",
+            "href": "https://www.cib.com.cn/en/corporate/base/rmb/"
+          },
+          {
+            "label": "HSBC China’s account FAQ",
+            "href": "https://www.business.hsbc.com.cn/en-gb/frequently-asked-questions"
+          }
+        ]
+      },
+      {
+        "heading": "4. Check the premises and verification requirements",
+        "paragraphs": [
+          "An address is more than a line on a registration form. It should reflect the legitimate arrangements for the business, its correspondence and record keeping. Confirm whether the bank requires a lease, address proof, site visit, an interview or the presence of the legal representative. Do not assume a particular address type or remote procedure will be acceptable in every city or branch.",
+          "Arrange verification and any appointment before making travel plans. If signed documents, original records or additional information are requested, allow time to prepare them."
+        ],
+        "links": []
+      },
+      {
+        "heading": "5. Plan the first transaction and bookkeeping together",
+        "paragraphs": [
+          "Once approved, establish a process for retaining contracts, invoices, bank statements, payment approvals and expense records. Make sure the person responsible for banking is clear about how receipts and payments will be matched to accounting records. For related-party and cross-border payments, obtain appropriate professional guidance before transferring funds. Good documentation protects the business and reduces confusion during tax and accounting work.",
+          "Planning a China company? Request a free 15–20 minute initial consultation at www.zysadvisory.com, email info@zysadvisory.com, or WhatsApp +86 18055161721. Tell us your proposed activity, city, ownership structure and payment needs so we can discuss a suitable approach.",
+          "General business information, not a guarantee of banking approval or individual legal, financial or tax advice. Confirm current requirements with the relevant bank and authorities."
+        ],
+        "links": [
+          {
+            "href": "/contact",
+            "label": "Request an initial consultation"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a business licence guarantee a bank account?",
+        "answer": "No. Banks review the application and supporting information independently."
+      },
+      {
+        "question": "Will every foreign shareholder need the same documents?",
+        "answer": "No. The ownership structure, account type and bank's verification requirements matter."
+      },
+      {
+        "question": "Can I choose a bank before registration?",
+        "answer": "You can discuss the proposed business and seek a current checklist early. Actual opening depends on the entity, bank and applicable process."
+      },
+      {
+        "question": "Can ZYS Advisory assist?",
+        "answer": "We help clients organize the company setup, documentation, banking preparation and ongoing bookkeeping. We do not guarantee bank approval."
+      }
+    ]
+  },
+  {
     slug: "hong-kong-company-registration-three-day-case",
     title: "Hong Kong Company Registration: A Three-Day Case and Document Checklist",
     metaTitle: "Hong Kong Company Registration: Three-Day Case & Checklist",
