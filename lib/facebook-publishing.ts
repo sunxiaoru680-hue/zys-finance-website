@@ -116,7 +116,7 @@ export function isPublishedArticle(article: BlogArticle, now = new Date()) {
 }
 
 export function isEligibleForCron(article: BlogArticle, includeBackfill = false, now = new Date()) {
-  if (!isPublishedArticle(article, now)) {
+  if (article.excludeFromAutoSocial || !isPublishedArticle(article, now)) {
     return false;
   }
 

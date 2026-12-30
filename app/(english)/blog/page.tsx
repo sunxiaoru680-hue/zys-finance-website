@@ -51,7 +51,7 @@ export default function BlogPage() {
                 <h2 className="mt-3 text-xl font-bold text-ink">{article.title}</h2>
                 <p className="mt-3 text-sm leading-7 text-graphite">{article.description}</p>
                 <p className="mt-4 text-xs leading-6 text-graphite">
-                  By {article.author} | Reviewed by {article.reviewedBy} | Published {article.published} | Updated {article.updated}
+                  By {article.author}{article.reviewedBy ? ` | Reviewed by ${article.reviewedBy}` : ""} | Published {article.published} | Updated {article.updated}
                 </p>
                 <p className="mt-5 text-sm font-bold text-evergreen">Read article</p>
               </div>

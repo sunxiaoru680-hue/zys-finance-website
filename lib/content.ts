@@ -1,5 +1,5 @@
 import { siteUrl } from "@/components/seo";
-import { editorialArticles, type EditorialFaq, type EditorialSection } from "@/lib/editorialArticles";
+import { editorialArticles, type EditorialBlock, type EditorialFaq, type EditorialSection } from "@/lib/editorialArticles";
 import { professionalArticles } from "@/lib/professionalArticles";
 
 export type ServicePage = {
@@ -44,7 +44,9 @@ export type BlogArticle = {
   summary?: string;
   published: string;
   author: string;
-  reviewedBy: string;
+  reviewedBy?: string;
+  excludeFromAutoSocial?: boolean;
+  contentBlocks?: EditorialBlock[];
   updated: string;
   category: string;
   imageAlt: string;
@@ -295,9 +297,9 @@ const generatedWithEditorialArticles: BlogArticle[] = generatedBlogArticles.map(
   return {
     ...article,
     ...editorial,
-    author: "ZYS Advisory Editorial Team",
-    reviewedBy: "ZYS Advisory Compliance Review",
-    featuredImage: `/blog/${editorial.slug}/opengraph-image`
+    author: editorial.author || "ZYS Advisory Editorial Team",
+    reviewedBy: editorial.reviewedBy === null ? undefined : editorial.reviewedBy || "ZYS Advisory Compliance Review",
+    featuredImage: editorial.featuredImage || `/blog/${editorial.slug}/opengraph-image`
   };
 });
 
@@ -305,9 +307,9 @@ const editorialOnlyArticles: BlogArticle[] = allEditorialArticles
   .filter((article) => !generatedSlugs.has(article.slug))
   .map((article) => ({
     ...article,
-    author: "ZYS Advisory Editorial Team",
-    reviewedBy: "ZYS Advisory Compliance Review",
-    featuredImage: `/blog/${article.slug}/opengraph-image`
+    author: article.author || "ZYS Advisory Editorial Team",
+    reviewedBy: article.reviewedBy === null ? undefined : article.reviewedBy || "ZYS Advisory Compliance Review",
+    featuredImage: article.featuredImage || `/blog/${article.slug}/opengraph-image`
   }));
 
 const allBlogArticles: BlogArticle[] = [...generatedWithEditorialArticles, ...editorialOnlyArticles].sort(byPublishedDateDesc);

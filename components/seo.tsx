@@ -255,6 +255,7 @@ export function articleSchema(article: { title: string; description: string; pub
     author: {
       "@type": "Organization",
       name: article.author,
+      "@id": article.author === companyName ? `${siteUrl}/#organization` : undefined,
       url: siteUrl
     },
     reviewedBy: article.reviewedBy
