@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ProfessionalCredentials } from "@/components/ProfessionalCredentials";
 import { CTA } from "@/components/CTA";
 import { PageHero } from "@/components/PageHero";
 import { strengths } from "@/components/siteData";
@@ -71,6 +72,7 @@ export default function AboutPage() {
           })}
         </div>
       </section>
+      <ProfessionalCredentials />
       <CTA />
     </>
   );

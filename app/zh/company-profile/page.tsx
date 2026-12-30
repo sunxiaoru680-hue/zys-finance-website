@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ProfessionalCredentials } from "@/components/ProfessionalCredentials";
 import Link from "next/link";
 import { ArrowRight, BadgeDollarSign, CheckCircle2, Download, HelpCircle } from "lucide-react";
 import {
@@ -138,6 +139,8 @@ export default function ZhCompanyProfilePage() {
           </div>
         </div>
       </section>
+
+      <ProfessionalCredentials language="zh" />
 
       <section className="bg-white py-16 md:py-24">
         <div className="container-shell grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ProfessionalCredentials } from "@/components/ProfessionalCredentials";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { LeadCapture } from "@/components/LeadCapture";
@@ -46,6 +47,7 @@ export default function Page() {
           </aside>
         </div>
       </section>
+      <ProfessionalCredentials />
       <LeadCapture />
     </>
   );
