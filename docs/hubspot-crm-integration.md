@@ -52,3 +52,24 @@ Optional environment variable overrides:
 ## Behavior
 
 If a contact with the same email already exists, the API updates that contact instead of creating a duplicate record.
+
+## Service category handling
+
+The browser submits a stable, unique service ID, not a mutable CRM option label.
+Every inquiry preserves the exact service label in the existing
+`zys_message` (or configured text property). If the private app can read the
+current contact-property schema, the route matches explicit, non-hidden
+service options by their real HubSpot internal values.
+
+The previously observed HubSpot choices do not distinguish audit services,
+business licenses and foreign investment consulting. Until those independent
+CRM options are verified, the route preserves the precise request in the text
+field rather than writing an incorrect accounting or Other categorization.
+The legacy accounting value `VAccounting & bookkeeping` was a HubSpot internal
+enum, not the form's displayed text. Explicit CRM schema-validation failures
+for that service enum omit the invalid enum on a single retry while retaining
+the submitted service in the message. Existing contacts are not overwritten
+with guessed categories. Never conduct a production inquiry with fictitious
+client data.
+
+Run the local mock mapping test with `node --test scripts/tests/contact-mapping.cjs`.

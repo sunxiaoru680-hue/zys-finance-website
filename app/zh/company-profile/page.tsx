@@ -4,15 +4,13 @@ import { ArrowRight, BadgeDollarSign, CheckCircle2, Download, HelpCircle } from 
 import {
   companyProfilePdfPath,
   companyProfilePricing,
-  registrationProcess,
-  requiredDocuments,
   visaPricing
 } from "@/lib/companyProfile";
-import { companyName, emailAddress, phoneNumber, siteUrl } from "@/components/seo";
+import { companyName, ogImage, emailAddress, phoneNumber, siteUrl } from "@/components/seo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 export const metadata: Metadata = {
-  title: "ZYS Advisory 公司资料 | 中国公司注册、财税、签证服务",
+  title: { absolute: "公司资料与服务指南 | ZYS Advisory" },
   description:
     "下载 ZYS Advisory 公司资料，了解中国公司注册、WFOE 外资公司注册、代理记账、税务服务、签证、工作许可、香港、美国、新加坡和迪拜公司注册服务。",
   alternates: {
@@ -23,13 +21,14 @@ export const metadata: Metadata = {
     }
   },
   openGraph: {
-    title: "ZYS Advisory 公司资料 | 中国公司注册、财税、签证服务",
+    title: "公司资料与服务指南 | ZYS Advisory",
     description:
       "中文公司资料页，包含服务项目、价格参考、签证费用、注册流程、所需文件和联系方式。",
     url: `${siteUrl}/zh/company-profile`,
     siteName: companyName,
     type: "website",
-    locale: "zh_CN"
+    locale: "zh_CN",
+    images: [{ url: ogImage, width: 1200, height: 630, alt: "ZYS Advisory" }]
   }
 };
 
@@ -63,6 +62,34 @@ const faqItems = [
   }
 ];
 
+const zhCompanyPriceText = [
+  ["中国公司注册 / 外商独资企业（WFOE）", "费用根据城市、注册地址、经营活动和许可要求确定。"],
+  ["香港公司注册", "包括设立协调和基本法定合规规划。"],
+  ["美国公司设立", "州政府费用、注册代理和 EIN 办理时间因司法辖区而异。"],
+  ["新加坡公司注册", "当地董事和公司秘书要求可能影响总费用。"],
+  ["迪拜 / 阿联酋公司设立", "最终费用取决于本土、自贸区或离岸设立路径。"],
+  ["月度代理记账与纳税申报", "费用取决于交易量、发票、工资和报告需求。"],
+  ["年度审计协调", "根据企业规模、资料质量和报告要求确定。"]
+] as const;
+const zhVisaPriceText = [
+  ["中国工作许可协助", "适用于符合条件的创始人、高管和外籍员工。"],
+  ["居留许可协调", "须具备有效工作许可并视当地预约情况而定。"],
+  ["商务签证指导", "提供文件清单和真实商务访问邀请规划支持。"],
+  ["家属签证协助", "为符合条件的家属提供文件审核与流程协调。"]
+] as const;
+function zhPrice(price: string) {
+  if (price === "Quoted by scope") return "按服务范围报价";
+  return price.replace(/^From USD (.+?) \/ month$/, "$1 美元/月起").replace(/^From USD (.+)$/, "$1 美元起");
+}
+
+const zhRequiredDocuments = [
+  "股东和董事护照或企业登记证明",
+  "拟设公司名称及经营范围",
+  "所需注册地址或租赁文件",
+  "最终受益所有人信息",
+  "授权书或其他授权文件",
+  "所选服务所需的财务、税务或签证资料"
+];
 const processLabels = ["咨询沟通", "架构与经营范围", "文件清单", "申请提交", "审批与执照", "银行税务与合规"];
 
 export default function ZhCompanyProfilePage() {
@@ -133,11 +160,11 @@ export default function ZhCompanyProfilePage() {
                 </tr>
               </thead>
               <tbody>
-                {companyProfilePricing.map(([service, price, note]) => (
-                  <tr key={service} className="border-t border-line align-top">
-                    <td className="p-4 font-semibold text-ink">{service}</td>
-                    <td className="p-4 text-gold">{price}</td>
-                    <td className="hidden p-4 text-graphite md:table-cell">{note}</td>
+                {companyProfilePricing.map(([, price], index) => (
+                  <tr key={zhCompanyPriceText[index][0]} className="border-t border-line align-top">
+                    <td className="p-4 font-semibold text-ink">{zhCompanyPriceText[index][0]}</td>
+                    <td className="p-4 text-gold">{zhPrice(price)}</td>
+                    <td className="hidden p-4 text-graphite md:table-cell">{zhCompanyPriceText[index][1]}</td>
                   </tr>
                 ))}
               </tbody>
@@ -154,12 +181,12 @@ export default function ZhCompanyProfilePage() {
               中国签证、工作许可和居留许可支持。
             </h2>
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              {visaPricing.map(([service, price, note]) => (
-                <div key={service} className="rounded-md border border-line bg-white p-5 shadow-sm">
+              {visaPricing.map(([, price], index) => (
+                <div key={zhVisaPriceText[index][0]} className="rounded-md border border-line bg-white p-5 shadow-sm">
                   <BadgeDollarSign aria-hidden="true" className="h-6 w-6 text-gold" />
-                  <h3 className="mt-4 font-bold text-ink">{service}</h3>
-                  <p className="mt-2 text-lg font-bold text-evergreen">{price}</p>
-                  <p className="mt-2 text-sm leading-7 text-graphite">{note}</p>
+                  <h3 className="mt-4 font-bold text-ink">{zhVisaPriceText[index][0]}</h3>
+                  <p className="mt-2 text-lg font-bold text-evergreen">{zhPrice(price)}</p>
+                  <p className="mt-2 text-sm leading-7 text-graphite">{zhVisaPriceText[index][1]}</p>
                 </div>
               ))}
             </div>
@@ -168,7 +195,7 @@ export default function ZhCompanyProfilePage() {
             <p className="text-sm font-bold uppercase text-gold">所需文件</p>
             <h2 className="mt-3 text-2xl font-bold">常见材料清单</h2>
             <div className="mt-6 space-y-4">
-              {requiredDocuments.map((item) => (
+              {zhRequiredDocuments.map((item) => (
                 <p key={item} className="flex gap-3 text-sm leading-7 text-white/82">
                   <CheckCircle2 aria-hidden="true" className="mt-1 h-5 w-5 flex-none text-gold" />
                   {item}
@@ -188,11 +215,10 @@ export default function ZhCompanyProfilePage() {
             </h2>
           </div>
           <div className="mt-10 grid gap-5 md:grid-cols-3 lg:grid-cols-6">
-            {registrationProcess.map((step, index) => (
+            {processLabels.map((step, index) => (
               <div key={step} className="relative rounded-md border border-line bg-paper p-5">
                 <p className="text-sm font-bold text-gold">0{index + 1}</p>
                 <h3 className="mt-3 text-base font-bold text-ink">{processLabels[index]}</h3>
-                <p className="mt-2 text-xs leading-5 text-graphite">{step}</p>
               </div>
             ))}
           </div>

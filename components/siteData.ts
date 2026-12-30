@@ -23,7 +23,8 @@ export const navItems = [
   { href: "/services/business-license", label: "Business Licenses" },
   { href: "/services/corporate-legal-advisory", label: "Legal Advisory" },
   { href: "/blog", label: "Blog" },
-  { href: "/case-studies", label: "Case Studies" },
+  { href: "/case-studies", label: "Service Scenarios" },
+  { href: "/partners", label: "International Partnerships" },
   { href: "/contact", label: "Contact" }
 ];
 

@@ -15,7 +15,8 @@ const aboutItems = [
   { href: "/company-profile", label: "Company Profile" },
   { href: "/our-team", label: "Our Team" },
   { href: "/experience", label: "Experience" },
-  { href: "/why-choose-us", label: "Why Choose Us" }
+  { href: "/why-choose-us", label: "Why Choose Us" },
+  { href: "/partners", label: "International Partnerships" }
 ];
 
 const serviceItems = [
@@ -29,7 +30,7 @@ const serviceItems = [
 
 const mainItems = [
   { href: "/blog", label: "Blog" },
-  { href: "/case-studies", label: "Case Studies" },
+  { href: "/case-studies", label: "Service Scenarios" },
   { href: "/contact", label: "Contact" }
 ];
 
