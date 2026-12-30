@@ -65,3 +65,26 @@ test('Legacy schema mock: never silently misclassify audit, license, foreign inv
     }
   } finally {global.fetch=original;delete process.env.HUBSPOT_PRIVATE_APP_TOKEN}
 });
+
+test('Schema access unavailable and obsolete enum rejected: retry only the rejected write', async () => {
+  process.env.HUBSPOT_PRIVATE_APP_TOKEN='mock-not-real';
+  let posts=0, final;
+  const original=global.fetch;
+  global.fetch=async (url, init)=>{
+    if(url.includes('/crm/v3/properties/')) return Response.json({message:'Missing read scope'}, {status:403});
+    if(url.endsWith('/search')) return Response.json({results:[{id:'existing-fixture'}]});
+    if(url.endsWith('/existing-fixture')){
+      posts++;
+      final=JSON.parse(init.body).properties;
+      if(posts===1) return Response.json({message:'INVALID_OPTION: zys_service_interested',category:'VALIDATION_ERROR'}, {status:400});
+      return Response.json({id:'existing-fixture'});
+    }
+    throw new Error('Unexpected path');
+  };
+  try {
+    await hub.createOrUpdateHubSpotContact({...sample,serviceInterested:'accounting-bookkeeping'});
+    assert.equal(posts,2);
+    assert.ok(!('zys_service_interested' in final));
+    assert.match(final.zys_message,/Accounting & bookkeeping/);
+  } finally {global.fetch=original;delete process.env.HUBSPOT_PRIVATE_APP_TOKEN}
+});

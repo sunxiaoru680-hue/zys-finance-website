@@ -12,11 +12,11 @@ export const location = "Nanjing, Jiangsu, China";
 export const officeAddress = "Nanjing, Jiangsu, China";
 export const businessHours = "Monday to Friday, 9:00 AM - 6:00 PM China Standard Time";
 export const siteUrl = "https://www.zysadvisory.com";
-export const ogImage = "/images/global-finance-consulting-hero.png";
+export const ogImage = "/images/zys-social-share.jpg";
 export const facebookUrl = process.env.NEXT_PUBLIC_FACEBOOK_URL || "https://www.facebook.com/zysadvisory/";
 export const linkedInUrl = process.env.NEXT_PUBLIC_LINKEDIN_URL || "https://www.linkedin.com/company/zys-advisory/";
 export const youtubeUrl = process.env.NEXT_PUBLIC_YOUTUBE_URL || "https://www.youtube.com/channel/UCZ1IK789H1u53cGCp9aavag";
-export const socialSharingTitle = companyName;
+export const socialSharingTitle = "China Business & Tax Advisory | ZYS Advisory";
 export const socialSharingDescription = "Professional Business Registration, Accounting, Tax, Visa and Global Corporate Services.";
 export const whatsappQrImage = "/images/whatsapp-business-qr.webp";
 export const whatsappQrAlt = "WhatsApp Business QR code for Nanjing ZYS Advisory Co., Ltd. China business and tax advisory consultation";
@@ -62,6 +62,20 @@ type SeoInput = {
   path?: string;
 };
 
+export function conciseText(value: string, limit: number) {
+  const text = value.trim().replace(/\s+/g, " ");
+  if (Array.from(text).length <= limit) return text;
+  const prefix = Array.from(text).slice(0, limit - 1).join("");
+  const word = prefix.lastIndexOf(" ");
+  return (word > limit * 0.68 ? prefix.slice(0, word) : prefix).replace(/[,:;|\s]+$/, "") + "…";
+}
+
+export function brandedTitle(value: string) {
+  const parts = value.replace(/\s*\|\s*(?:Nanjing ZYS Advisory Co\., Ltd\.|ZYS Advisory)$/i, "").split(" | ");
+  const clean = parts.length > 1 && parts.join(" | ").length > 45 ? parts[0] : parts.join(" | ");
+  return `${conciseText(clean, 45)} | ZYS Advisory`;
+}
+
 export function createPageMetadata({
   title,
   description,
@@ -70,11 +84,13 @@ export function createPageMetadata({
 }: SeoInput): Metadata {
   const allKeywords = Array.from(new Set([...keywords, ...coreKeywords]));
   const canonical = new URL(path, siteUrl).toString();
+  const seoTitle = brandedTitle(title);
+  const seoDescription = conciseText(description, 160);
 
   return {
     metadataBase: new URL(siteUrl),
-    title,
-    description,
+    title: { absolute: seoTitle },
+    description: seoDescription,
     keywords: allKeywords,
     alternates: {
       canonical,
@@ -83,8 +99,8 @@ export function createPageMetadata({
       }
     },
     openGraph: {
-      title: `${title} | ${companyName}`,
-      description,
+      title: seoTitle,
+      description: seoDescription,
       url: canonical,
       siteName: "ZYS Advisory",
       type: "website",
@@ -100,8 +116,8 @@ export function createPageMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | ${companyName}`,
-      description,
+      title: seoTitle,
+      description: seoDescription,
       images: [ogImage]
     }
   };

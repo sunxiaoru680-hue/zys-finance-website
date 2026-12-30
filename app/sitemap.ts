@@ -7,6 +7,7 @@ import { internationalLocales } from "@/lib/localizedLanding";
 const staticRoutes = [
   "",
   "/about",
+  "/partners",
   "/our-team",
   "/experience",
   "/why-choose-us",
@@ -32,7 +33,7 @@ const zhRoutes = ["/zh", "/zh/company-profile", "/zh/contact"];
 const internationalRoutes = internationalLocales.map((locale) => `/${locale}`);
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2026-07-03T00:00:00.000Z");
+  const lastModified = new Date("2026-12-30T00:00:00.000Z");
   const serviceRoutes = servicePages.map((service) => `/services/${service.slug}`);
   const cityRoutes = cityRegistrationPages.map((page) => page.path);
   const blogRoutes = blogArticles.map((article) => ({ route: `/blog/${article.slug}`, updated: article.updated }));

@@ -14,7 +14,7 @@ import {
   Scale,
   ShieldCheck
 } from "lucide-react";
-import { faqSchema, siteUrl, StructuredData } from "@/components/seo";
+import { conciseText, faqSchema, ogImage, siteUrl, StructuredData } from "@/components/seo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import {
   internationalLocales,
@@ -59,8 +59,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const canonical = `${siteUrl}/${locale}`;
 
   return {
-    title: content.seoTitle,
-    description: content.metaDescription,
+    title: { absolute: content.seoTitle },
+    description: conciseText(content.metaDescription, 160),
     keywords: content.keywords,
     alternates: {
       canonical,
@@ -68,14 +68,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     },
     openGraph: {
       title: content.seoTitle,
-      description: content.metaDescription,
+      description: conciseText(content.metaDescription, 160),
       url: canonical,
       siteName: "ZYS Advisory",
       type: "website",
       locale: content.locale,
       images: [
         {
-          url: "/images/global-finance-consulting-hero.png",
+          url: ogImage,
           width: 1200,
           height: 630,
           alt: content.title
@@ -85,8 +85,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     twitter: {
       card: "summary_large_image",
       title: content.seoTitle,
-      description: content.metaDescription,
-      images: ["/images/global-finance-consulting-hero.png"]
+      description: conciseText(content.metaDescription, 160),
+      images: [ogImage]
     }
   };
 }

@@ -406,7 +406,7 @@ ${siteUrl}/blog/china-commercial-contract-review-checklist-foreign-companies-202
           "Finally, examine termination, transition assistance, continuing obligations, liability allocation, dispute resolution, governing law, language and notice provisions. The dispute clause should identify a workable forum and institution where relevant. The business must also understand interim remedies, evidence preservation and the cost of enforcement. Avoid copying a dispute clause from an unrelated contract without considering assets, location and transaction value."
         ],
         links: [
-          { href: "https://english.court.gov.cn/2020-11/11/c_761684.htm", label: "Official court publication: Civil Code of the People's Republic of China" }
+          { href: "https://english.www.gov.cn/archive/lawsregulations/202012/31/content_WS5fedad98c6d0f72576943005.html", label: "Official government publication: Civil Code of the People's Republic of China" }
         ]
       },
       {

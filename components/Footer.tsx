@@ -21,7 +21,7 @@ export function Footer() {
       <div className="container-shell grid gap-10 py-14 md:grid-cols-[1.15fr_0.7fr_0.7fr_0.9fr]">
         <div>
           <p className="text-lg font-bold">{companyName}</p>
-          <p className="mt-1 text-sm font-semibold text-white/75">Logo: ZYS</p>
+          <p className="mt-1 text-sm font-semibold text-white/75">China Business &amp; Tax Advisory</p>
           <p className="mt-4 max-w-md text-sm leading-7 text-white/75">
             Professional China company registration, corporate legal advisory,
             accounting, tax advisory, work visa, business license, audit, and
@@ -35,7 +35,7 @@ export function Footer() {
         <div>
           <p className="font-semibold">Company</p>
           <div className="mt-4 grid gap-2">
-            {navItems.slice(0, 5).map((item) => (
+            {[...navItems.slice(0, 5), { href: "/partners", label: "International Partnerships" }].map((item) => (
               <Link key={item.href} href={item.href} className="text-sm text-white/75 hover:text-white">
                 {item.label}
               </Link>

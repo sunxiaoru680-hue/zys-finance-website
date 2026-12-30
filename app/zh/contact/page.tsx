@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import {
   businessHours,
-  companyName,
+  companyName, ogImage,
   emailAddress,
   emailMailto,
   officeAddress,
@@ -16,7 +16,7 @@ import {
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 export const metadata: Metadata = {
-  title: "联系 ZYS Advisory | 中国公司注册、财税与签证咨询",
+  title: { absolute: "联系顾问、预约咨询 | ZYS Advisory" },
   description:
     "通过 WhatsApp 或邮件联系 ZYS Advisory，咨询中国公司注册、外资公司注册、代理记账、税务服务、工作签证、香港公司、美国公司、新加坡公司和迪拜公司注册。",
   alternates: {
@@ -27,12 +27,13 @@ export const metadata: Metadata = {
     }
   },
   openGraph: {
-    title: "联系 ZYS Advisory | 中国公司注册、财税与签证咨询",
+    title: "联系顾问、预约咨询 | ZYS Advisory",
     description: "预约中文或英文顾问，沟通公司注册、财税合规、签证许可和跨境企业服务。",
     url: `${siteUrl}/zh/contact`,
     siteName: companyName,
     type: "website",
-    locale: "zh_CN"
+    locale: "zh_CN",
+    images: [{ url: ogImage, width: 1200, height: 630, alt: "ZYS Advisory" }]
   }
 };
 

@@ -3,11 +3,11 @@ import Link from "next/link";
 import { ArrowRight, Building2, CheckCircle2, Download, FileText, Globe2, Plane, ShieldCheck } from "lucide-react";
 import { companyProfilePdfPath } from "@/lib/companyProfile";
 import { zhNavItems } from "@/lib/i18n";
-import { companyName, emailAddress, phoneNumber, siteUrl } from "@/components/seo";
+import { companyName, ogImage, emailAddress, phoneNumber, siteUrl } from "@/components/seo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 export const metadata: Metadata = {
-  title: "ZYS Advisory 中文站 | 外资公司注册、财税、签证与跨境企业服务",
+  title: { absolute: "中国公司注册、财税与签证 | ZYS Advisory" },
   description:
     "南京 ZYS Advisory 为海外投资者和中国企业提供中国公司注册、WFOE 外资公司注册、代理记账、税务服务、工作签证、香港公司、美国公司、新加坡公司和迪拜公司注册服务。",
   alternates: {
@@ -30,13 +30,14 @@ export const metadata: Metadata = {
     }
   },
   openGraph: {
-    title: "ZYS Advisory 中文站 | 外资公司注册、财税、签证与跨境企业服务",
+    title: "中国公司注册、财税与签证 | ZYS Advisory",
     description:
       "面向海外投资者和中国企业的一站式公司注册、财税合规、签证许可和跨境企业服务。",
     url: `${siteUrl}/zh`,
     siteName: companyName,
     type: "website",
-    locale: "zh_CN"
+    locale: "zh_CN",
+    images: [{ url: ogImage, width: 1200, height: 630, alt: "ZYS Advisory" }]
   }
 };
 

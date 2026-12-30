@@ -36,6 +36,12 @@ export function getHubSpotConfig() {
   };
 }
 
+class HubSpotRequestError extends Error {
+  constructor(public readonly status: number, public readonly payload: HubSpotObjectResponse | HubSpotSearchResponse) {
+    super(safeHubSpotError(status, payload));
+  }
+}
+
 function safeHubSpotError(status: number, payload: HubSpotObjectResponse | HubSpotSearchResponse) {
   const message = payload.message || "HubSpot request failed.";
   const category = payload.category ? ` ${payload.category}.` : "";
@@ -65,7 +71,7 @@ async function hubSpotFetch<T>(path: string, init: RequestInit) {
   const payload = (await response.json()) as T & HubSpotObjectResponse & HubSpotSearchResponse;
 
   if (!response.ok) {
-    throw new Error(safeHubSpotError(response.status, payload));
+    throw new HubSpotRequestError(response.status, payload);
   }
 
   return payload as T;
@@ -140,27 +146,39 @@ async function findContactByEmail(email: string) {
   return result.results?.[0] || null;
 }
 
+async function writeContact(path: string, method: "POST" | "PATCH", properties: Record<string, string>) {
+  const post = (data: Record<string, string>) => hubSpotFetch<HubSpotObjectResponse>(path, {
+    method,
+    body: JSON.stringify({ properties: data })
+  });
+  try {
+    return await post(properties);
+  } catch (error) {
+    const { serviceInterestedProperty } = getHubSpotConfig();
+    // A rejected validation request has not created a contact. Only retry
+    // when the response explicitly rejects this exact enum property.
+    if (!(error instanceof HubSpotRequestError) || error.status !== 400 || !(serviceInterestedProperty in properties)) throw error;
+    const response = JSON.stringify(error.payload);
+    if (!response.includes("INVALID_OPTION") || !response.includes(serviceInterestedProperty)) throw error;
+    const withoutInvalidEnum = { ...properties };
+    delete withoutInvalidEnum[serviceInterestedProperty];
+    return post(withoutInvalidEnum);
+  }
+}
+
 export async function createOrUpdateHubSpotContact(submission: ContactSubmission) {
   const properties = buildHubSpotContactProperties(submission, await getServiceValue(submission.serviceInterested));
   const existing = await findContactByEmail(submission.email);
 
   if (existing?.id) {
-    const updated = await hubSpotFetch<HubSpotObjectResponse>(`/crm/v3/objects/contacts/${existing.id}`, {
-      method: "PATCH",
-      body: JSON.stringify({ properties })
-    });
-
+    const updated = await writeContact(`/crm/v3/objects/contacts/${existing.id}`, "PATCH", properties);
     return {
       action: "updated" as const,
       contactId: updated.id || existing.id
     };
   }
 
-  const created = await hubSpotFetch<HubSpotObjectResponse>("/crm/v3/objects/contacts", {
-    method: "POST",
-    body: JSON.stringify({ properties })
-  });
-
+  const created = await writeContact("/crm/v3/objects/contacts", "POST", properties);
   return {
     action: "created" as const,
     contactId: created.id || ""
