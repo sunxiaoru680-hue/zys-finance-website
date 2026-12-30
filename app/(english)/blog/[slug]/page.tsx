@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { LeadCapture } from "@/components/LeadCapture";
+import { EditorialArticleBody } from "@/components/EditorialArticleBody";
 import { articleSchema, brandedTitle, conciseText, companyName, createPageMetadata, emailAddress, faqSchema, phoneNumber, siteUrl, StructuredData } from "@/components/seo";
 import { articleCanonicalUrl, articleFaqs, articleFeaturedImageUrl, blogArticles, breadcrumbSchema, getArticleBySlug, isEditoriallyReviewedArticle, servicePages } from "@/lib/content";
 import type { EditorialSection } from "@/lib/editorialArticles";
@@ -171,7 +172,7 @@ export default async function BlogArticlePage({ params }: Props) {
             ) : null}
             <div className="mt-5 flex flex-wrap gap-3 text-sm font-semibold text-graphite">
               <span>By {article.author}</span>
-              <span>Reviewed by {article.reviewedBy}</span>
+              {article.reviewedBy ? <span>Reviewed by {article.reviewedBy}</span> : null}
               <span>Published {article.published}</span>
               <span>Last updated {article.updated}</span>
               <span>{article.readingTime}</span>
@@ -180,7 +181,7 @@ export default async function BlogArticlePage({ params }: Props) {
         </header>
         <section className="py-16 md:py-24">
           <div className="container-shell grid gap-10 lg:grid-cols-[0.72fr_0.28fr]">
-            <div className="space-y-8">
+            <div className="min-w-0 space-y-8">
               <figure className="overflow-hidden rounded-md border border-line bg-white shadow-sm">
                 <Image
                   src={article.featuredImage}
@@ -194,9 +195,9 @@ export default async function BlogArticlePage({ params }: Props) {
                   {article.imageAlt}
                 </figcaption>
               </figure>
-              <p className="rounded-md border border-line bg-white p-7 text-base leading-8 text-graphite shadow-sm">
+              {!article.contentBlocks && <p className="rounded-md border border-line bg-white p-7 text-base leading-8 text-graphite shadow-sm">
                 This guide is written by {companyName} for founders, finance teams, legal teams, and investors who need an executive-level explanation of {article.title}. It is general business information and should not be treated as formal legal, tax, accounting, immigration, or investment advice.
-              </p>
+              </p>}
               <section className="rounded-md border border-line bg-white p-7 shadow-sm">
                 <h2 className="text-2xl font-bold text-ink">Related planning resources</h2>
                 <div className="mt-5 grid gap-3 text-sm font-semibold text-evergreen sm:grid-cols-2">
@@ -210,7 +211,7 @@ export default async function BlogArticlePage({ params }: Props) {
                   <Link href="/contact">Request a consultation</Link>
                 </div>
               </section>
-              {articleSections(article).map((section) => (
+              {article.contentBlocks ? <EditorialArticleBody blocks={article.contentBlocks} /> : articleSections(article).map((section) => (
                 <section key={section.heading} className="rounded-md border border-line bg-white p-7 shadow-sm">
                   <h2 className="text-2xl font-bold text-ink">{section.heading}</h2>
                   {section.paragraphs.map((paragraph) => (
@@ -246,7 +247,7 @@ export default async function BlogArticlePage({ params }: Props) {
               <h2 className="text-xl font-bold">Article details</h2>
               <div className="mt-5 space-y-4 text-sm leading-7 text-graphite">
                 <p><strong className="text-ink">Author:</strong> {article.author}</p>
-                <p><strong className="text-ink">Reviewed by:</strong> {article.reviewedBy}</p>
+                {article.reviewedBy ? <p><strong className="text-ink">Reviewed by:</strong> {article.reviewedBy}</p> : null}
                 <p><strong className="text-ink">Category:</strong> {article.category}</p>
                 <p><strong className="text-ink">Reading time:</strong> {article.readingTime}</p>
                 <p><strong className="text-ink">Company:</strong> {companyName}</p>
@@ -276,7 +277,7 @@ export default async function BlogArticlePage({ params }: Props) {
             </aside>
           </div>
         </section>
-        <section className="bg-white py-16 md:py-24">
+        {!article.contentBlocks && <section className="bg-white py-16 md:py-24">
           <div className="container-shell">
             <h2 className="text-3xl font-bold">FAQ</h2>
             <div className="mt-8 grid gap-4 lg:grid-cols-3">
@@ -288,7 +289,7 @@ export default async function BlogArticlePage({ params }: Props) {
               ))}
             </div>
           </div>
-        </section>
+        </section>}
       </article>
       <LeadCapture title={`Discuss ${article.title}`} />
     </>

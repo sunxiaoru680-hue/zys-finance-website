@@ -16,6 +16,13 @@ export type EditorialSection = {
   }[];
 };
 
+export type EditorialInline = { text: string; href?: string; bold?: boolean; italic?: boolean };
+export type EditorialBlock =
+  | { kind: "heading"; level: 2 | 3; content: EditorialInline[] }
+  | { kind: "paragraph"; content: EditorialInline[] }
+  | { kind: "list"; items: EditorialInline[][] }
+  | { kind: "table"; rows: EditorialInline[][][] };
+
 export type EditorialArticle = {
   slug: string;
   title: string;
@@ -29,11 +36,16 @@ export type EditorialArticle = {
   keyword: string;
   longTailKeywords?: string[];
   imageAlt: string;
+  author?: string;
+  reviewedBy?: string | null;
+  featuredImage?: string;
+  excludeFromAutoSocial?: boolean;
+  contentBlocks?: EditorialBlock[];
   sections: EditorialSection[];
   faqs: EditorialFaq[];
   relatedServiceHrefs: string[];
   relatedArticleSlugs: string[];
-  facebookPost: string;
+  facebookPost?: string;
 };
 
 export const editorialArticles: EditorialArticle[] = [

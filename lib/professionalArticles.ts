@@ -1,9 +1,11 @@
 import { siteUrl } from "@/components/seo";
 import type { EditorialArticle } from "@/lib/editorialArticles";
+import { nanjingWfoe2027 } from "@/lib/nanjingWfoe2027";
 
 const published = "2026-11-19";
 
 export const professionalArticles: EditorialArticle[] = [
+  nanjingWfoe2027,
   {
     "slug": "china-wfoe-pre-registration-readiness-checklist",
     "title": "Before You Register a WFOE in China: 8 Decisions Foreign Investors Should Make",
