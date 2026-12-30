@@ -30,7 +30,7 @@ const serviceItems = [
 
 const mainItems = [
   { href: "/blog", label: "Blog" },
-  { href: "/case-studies", label: "Service Scenarios" },
+  { href: "/case-studies", label: "Case Studies & Scenarios" },
   { href: "/contact", label: "Contact" }
 ];
 
