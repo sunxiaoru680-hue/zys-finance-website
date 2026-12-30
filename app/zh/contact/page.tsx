@@ -96,7 +96,7 @@ export default function ZhContactPage() {
         </div>
       </section>
 
-      <section className="py-16 md:py-24">
+      <section id="inquiry-form" className="scroll-mt-36 py-16 md:py-24">
         <div className="container-shell grid gap-12 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <p className="text-sm font-bold uppercase text-evergreen">联系方式</p>

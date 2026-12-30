@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { Send } from "lucide-react";
 import { trackConsultationRequest } from "@/components/analytics";
 import { contactBudgetOptions, contactServiceOptions } from "@/lib/contactOptions";
@@ -16,7 +17,8 @@ export function ContactForm() {
 
   return (
     <form
-      className="rounded-md border border-line bg-white p-6 shadow-soft"
+      id="inquiry-form"
+      className="scroll-mt-36 rounded-md border border-line bg-white p-6 shadow-soft"
       onSubmit={async (event) => {
         event.preventDefault();
         setStatus("submitting");
@@ -92,24 +94,6 @@ export function ContactForm() {
           />
         </label>
         <label className="grid gap-2 text-sm font-semibold text-ink">
-          Company
-          <input
-            name="company"
-            autoComplete="organization"
-            className="focus-ring min-h-11 rounded-md border border-line px-3 font-normal"
-            placeholder="Company name"
-          />
-        </label>
-        <label className="grid gap-2 text-sm font-semibold text-ink">
-          Country
-          <input
-            name="country"
-            autoComplete="country-name"
-            className="focus-ring min-h-11 rounded-md border border-line px-3 font-normal"
-            placeholder="Country or region"
-          />
-        </label>
-        <label className="grid gap-2 text-sm font-semibold text-ink">
           WhatsApp
           <input
             name="whatsapp"
@@ -136,6 +120,28 @@ export function ContactForm() {
             ))}
           </select>
         </label>
+      </div>
+      <details className="mt-4 rounded-md border border-line p-3">
+        <summary className="focus-ring cursor-pointer text-sm font-semibold text-graphite">Company, country and budget (optional)</summary>
+        <div className="mt-4 grid gap-4 md:grid-cols-2">
+        <label className="grid gap-2 text-sm font-semibold text-ink">
+          Company
+          <input
+            name="company"
+            autoComplete="organization"
+            className="focus-ring min-h-11 rounded-md border border-line px-3 font-normal"
+            placeholder="Company name"
+          />
+        </label>
+        <label className="grid gap-2 text-sm font-semibold text-ink">
+          Country
+          <input
+            name="country"
+            autoComplete="country-name"
+            className="focus-ring min-h-11 rounded-md border border-line px-3 font-normal"
+            placeholder="Country or region"
+          />
+        </label>
         <label className="grid gap-2 text-sm font-semibold text-ink">
           Budget
           <select
@@ -151,7 +157,8 @@ export function ContactForm() {
             ))}
           </select>
         </label>
-      </div>
+        </div>
+      </details>
       <label className="hidden" aria-hidden="true">
         Website
         <input name="website" tabIndex={-1} autoComplete="off" />
@@ -166,6 +173,9 @@ export function ContactForm() {
           placeholder="Tell us about your business goals, timeline, and location."
         />
       </label>
+      <p className="mt-4 text-xs leading-6 text-graphite">
+        We use your details to respond to your inquiry. Read our <Link href="/privacy-policy" className="font-semibold text-evergreen underline">privacy policy</Link>. Please do not include identity documents or financial information.
+      </p>
       <button
         type="submit"
         disabled={status === "submitting"}

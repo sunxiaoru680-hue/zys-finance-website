@@ -1,6 +1,6 @@
 import { CalendarDays, Mail } from "lucide-react";
 import { ButtonLink } from "@/components/ButtonLink";
-import { calendlyUrl, emailMailto } from "@/components/seo";
+import { consultationUrl, emailMailto } from "@/components/seo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 export function LeadCapture({ title = "Request a consultation", text = "Share your China business objective, ownership structure, tax questions, visa needs, and target timeline. ZYS will outline practical next steps." }) {
@@ -14,9 +14,9 @@ export function LeadCapture({ title = "Request a consultation", text = "Share yo
         </div>
         <div className="flex flex-col gap-3 sm:flex-row md:flex-col">
           <ButtonLink href="/contact" variant="light">Request Consultation</ButtonLink>
-          <a className="focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-white bg-white px-5 py-3 text-sm font-semibold text-ink transition hover:bg-paper" href={calendlyUrl} target="_blank" rel="noopener noreferrer">
+          <a className="focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-white bg-white px-5 py-3 text-sm font-semibold text-ink transition hover:bg-paper" href={consultationUrl}>
             <CalendarDays aria-hidden="true" className="h-4 w-4" />
-            Book Meeting
+            Request a Meeting
           </a>
           <WhatsAppButton
             source="lead_capture"

@@ -1,3 +1,5 @@
+import { fallbackHubSpotServiceValue, getContactServiceLabel, resolveHubSpotServiceValue } from "./contactOptions";
+
 export type ContactSubmission = {
   firstName: string;
   lastName: string;
@@ -69,11 +71,38 @@ async function hubSpotFetch<T>(path: string, init: RequestInit) {
   return payload as T;
 }
 
-export function buildHubSpotContactProperties(submission: ContactSubmission) {
+type HubSpotProperty = {
+  type?: string;
+  options?: { label: string; value: string; hidden?: boolean }[];
+};
+
+async function getServiceValue(serviceId: string) {
+  const { serviceInterestedProperty } = getHubSpotConfig();
+  try {
+    const property = await hubSpotFetch<HubSpotProperty>(`/crm/v3/properties/contacts/${encodeURIComponent(serviceInterestedProperty)}`, {
+      method: "GET"
+    });
+    if (property.type === "enumeration") {
+      return resolveHubSpotServiceValue(serviceId, property.options || []);
+    }
+    if (property.type === "string") return getContactServiceLabel(serviceId);
+    return "";
+  } catch {
+    // A private-token schema permission may be absent. Preserve the full
+    // service selection in the existing message field even in that case.
+    return fallbackHubSpotServiceValue(serviceId);
+  }
+}
+
+export function buildHubSpotContactProperties(submission: ContactSubmission, crmServiceValue: string) {
   const config = getHubSpotConfig();
-  const messageWithBudget = submission.budget
-    ? `${submission.message}\n\nBudget: ${submission.budget}`
-    : submission.message;
+  const serviceLabel = getContactServiceLabel(submission.serviceInterested);
+  if (!serviceLabel) throw new Error("Unknown contact service.");
+  const messageWithService = [
+    `Service requested: ${serviceLabel}`,
+    submission.message,
+    ...(submission.budget ? [`Budget: ${submission.budget}`] : [])
+  ].join("\n\n");
 
   return cleanProperties({
     firstname: submission.firstName,
@@ -82,8 +111,8 @@ export function buildHubSpotContactProperties(submission: ContactSubmission) {
     country: submission.country,
     email: submission.email,
     phone: submission.whatsapp,
-    [config.serviceInterestedProperty]: submission.serviceInterested,
-    [config.messageProperty]: messageWithBudget,
+    [config.serviceInterestedProperty]: crmServiceValue,
+    [config.messageProperty]: messageWithService,
     [config.sourceProperty]: "ZYS Advisory website contact form"
   });
 }
@@ -112,7 +141,7 @@ async function findContactByEmail(email: string) {
 }
 
 export async function createOrUpdateHubSpotContact(submission: ContactSubmission) {
-  const properties = buildHubSpotContactProperties(submission);
+  const properties = buildHubSpotContactProperties(submission, await getServiceValue(submission.serviceInterested));
   const existing = await findContactByEmail(submission.email);
 
   if (existing?.id) {

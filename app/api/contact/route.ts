@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { mapBudgetToHubSpotValue, mapServiceInterestedToHubSpotValue } from "@/lib/contactOptions";
+import { mapBudgetToHubSpotValue, normalizeContactService } from "@/lib/contactOptions";
 import { createOrUpdateHubSpotContact, type ContactSubmission } from "@/lib/hubspot";
 
 export const runtime = "nodejs";
@@ -70,7 +70,7 @@ function validateSubmission(body: ContactRequestBody) {
     }
   }
 
-  if (!mapServiceInterestedToHubSpotValue(clean(body.serviceInterested, 160))) {
+  if (!normalizeContactService(clean(body.serviceInterested, 160))) {
     return "Please select a valid service.";
   }
 
@@ -90,7 +90,7 @@ function normalizeSubmission(body: ContactRequestBody): ContactSubmission {
     country: clean(body.country, 100),
     email: clean(body.email, 254).toLowerCase(),
     whatsapp: clean(body.whatsapp, 80),
-    serviceInterested: mapServiceInterestedToHubSpotValue(clean(body.serviceInterested, 160)),
+    serviceInterested: normalizeContactService(clean(body.serviceInterested, 160)),
     budget: mapBudgetToHubSpotValue(clean(body.budget, 100)),
     message: clean(body.message, 4000)
   };
