@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { VerifiedWorkPermitCase } from "@/components/VerifiedWorkPermitCase";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { LeadCapture } from "@/components/LeadCapture";
 import { createPageMetadata } from "@/components/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Client Scenarios",
-  description: "Illustrative China registration, accounting, tax, visa and cross-border advisory examples, with practical service steps.",
+  title: "Client Cases and Scenarios",
+  description: "Read an actual redacted China work permit notice case and illustrative business registration, accounting, tax and cross-border advisory scenarios.",
   keywords: ["China Company Registration", "China Accounting", "China Tax Consultant", "Foreign Investment China"],
   path: "/case-studies"
 });
@@ -44,20 +45,24 @@ const scenarios = [
 export default function Page() {
   return (
     <>
-      <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Client Scenarios", href: "/case-studies" }]} />
+      <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Cases and Scenarios", href: "/case-studies" }]} />
       <section className="bg-white py-16 md:py-24">
         <div className="container-shell max-w-4xl">
-          <p className="text-sm font-bold uppercase text-evergreen">Client Scenarios</p>
-          <h1 className="mt-4 text-4xl font-bold leading-tight md:text-6xl">Representative advisory scenarios</h1>
+          <p className="text-sm font-bold uppercase text-evergreen">Cases and Scenarios</p>
+          <h1 className="mt-4 text-4xl font-bold leading-tight md:text-6xl">Actual client cases and advisory scenarios</h1>
           <p className="mt-6 text-lg leading-8 text-graphite">
-            These hypothetical examples illustrate common China registration,
-            accounting, tax, visa, license, and cross-border planning situations.
-            They do not represent actual engagements, client testimonials, or promised outcomes.
+            We share a redacted record of a real client case below, followed by clearly labelled illustrative scenarios for common business and compliance situations.
           </p>
         </div>
       </section>
+      <VerifiedWorkPermitCase />
       <section className="py-16 md:py-24">
         <div className="container-shell grid gap-6">
+          <div className="max-w-3xl">
+            <p className="text-sm font-bold uppercase text-evergreen">Illustrative scenarios</p>
+            <h2 className="mt-3 text-3xl font-bold text-ink">Representative advisory situations</h2>
+            <p className="mt-3 text-base leading-7 text-graphite">The examples below are hypothetical, not verified client engagements, client testimonials, or promised outcomes.</p>
+          </div>
           {scenarios.map((scenario) => (
             <article key={scenario.profile} className="rounded-md border border-line bg-white p-8 shadow-sm">
               <h2 className="text-2xl font-bold text-ink">{scenario.profile}</h2>
