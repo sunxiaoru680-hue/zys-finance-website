@@ -1,10 +1,12 @@
 import { siteUrl } from "@/components/seo";
 import type { EditorialArticle } from "@/lib/editorialArticles";
+import { anhuiWfoe2027 } from "@/lib/anhuiWfoe2027";
 import { nanjingWfoe2027 } from "@/lib/nanjingWfoe2027";
 
 const published = "2026-11-19";
 
 export const professionalArticles: EditorialArticle[] = [
+  anhuiWfoe2027,
   nanjingWfoe2027,
   {
     "slug": "china-wfoe-pre-registration-readiness-checklist",
